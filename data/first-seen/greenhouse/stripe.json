@@ -451,7 +451,7 @@
     "8176256": {"t":"Marketing Operations Manager, APAC Events","f":"2026-10-24"},
     "8176724": {"t":"Sales Manager, Enterprise CEE","f":"2026-10-24"},
     "8176726": {"t":"Sales Manager, Enterprise, DACH","f":"2026-10-24"},
-    "8176728": {"t":"Sales Manager, SMB, UKI","f":"2026-10-24","g":"2026-11-18"},
+    "8176728": {"t":"Sales Manager, SMB, UKI","f":"2026-10-24"},
     "8176730": {"t":"Sales Manager, SMB & Mid-Market","f":"2026-10-24"},
     "8176733": {"t":"Senior Sales Manager, Startups New Business, EMEA","f":"2026-10-24"},
     "8176737": {"t":"Sales Manager, Enterprise (Grower)","f":"2026-10-24","g":"2026-11-03"},
@@ -1069,8 +1069,8 @@
     "8407180": {"t":"Engineering Manager - Developer Tooling","f":"2026-11-23"},
     "8411021": {"t":"Account Executive, Commercial Scaled Grower","f":"2026-11-23"},
     "8411217": {"t":"Accounts Payable Analyst","f":"2026-11-25"},
-    "8411927": {"t":"Software Engineer, Data Warehouse Analytics","f":"2026-11-23"},
-    "8411988": {"t":"Software Engineer, Core Technology","f":"2026-11-23"},
+    "8411927": {"t":"Software Engineer, Data Warehouse Analytics","f":"2026-11-23","g":"2026-11-28"},
+    "8411988": {"t":"Software Engineer, Core Technology","f":"2026-11-23","g":"2026-11-28"},
     "8412977": {"t":"Account Executive, Product Crypto/Stablecoins","f":"2026-11-25"},
     "8412981": {"t":"Head of Revenue Finance Automation, Finance & Strategy","f":"2026-11-25"},
     "8412983": {"t":"Account Executive Product, Crypto/Stablecoins","f":"2026-11-25"},
@@ -1083,6 +1083,13 @@
     "8417785": {"t":"Operations Insights, Business Partner Analyst","f":"2026-11-26"},
     "8417797": {"t":"Staff Software Engineer, Batch Compute","f":"2026-11-26"},
     "8419418": {"t":"Sales Development Representative (Swedish Fluency)","f":"2026-11-27"},
-    "8421000": {"t":"Software Engineer, Full Stack Atlas","f":"2026-11-27"}
+    "8421000": {"t":"Software Engineer, Full Stack Atlas","f":"2026-11-27"},
+    "8421091": {"t":"Software Engineer, Backend","f":"2026-11-28"},
+    "8421263": {"t":"Product Strategy & Operations, Crypto S&O","f":"2026-11-28"},
+    "8421367": {"t":"Software Engineer, Reporting Platform","f":"2026-11-28"},
+    "8421387": {"t":"Software Engineer, Backend","f":"2026-11-28"},
+    "8421413": {"t":"Business Operations","f":"2026-11-28"},
+    "8421434": {"t":"Software Engineer","f":"2026-11-28"},
+    "8421452": {"t":"Software Engineer","f":"2026-11-28"}
   }
 }
