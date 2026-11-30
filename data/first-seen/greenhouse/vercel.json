@@ -45,7 +45,7 @@
     "6102654004": {"t":"GRC Analyst","f":"2026-10-24"},
     "6105394004": {"t":"Software Engineer, CDN Content","f":"2026-10-24"},
     "6111005004": {"t":"Head of Solutions Architecture, EMEA","f":"2026-10-24"},
-    "6111332004": {"t":"Security Software Engineer, Detection & Response","f":"2026-10-24"},
+    "6111332004": {"t":"Security Software Engineer, Detection & Response","f":"2026-10-24","g":"2026-11-30"},
     "6112845004": {"t":"Senior Technical Account Manager","f":"2026-10-24"},
     "6113157004": {"t":"Software Engineer, Compute","f":"2026-10-24","g":"2026-11-03"},
     "6115908004": {"t":"Engineering Manager, Dashboard","f":"2026-10-24"},
@@ -116,6 +116,7 @@
     "6264524004": {"t":"Software Engineer, Vercel Agent","f":"2026-11-19"},
     "6268187004": {"t":"Director, Partner Marketing","f":"2026-11-21"},
     "6269284004": {"t":"Manager, Technical Account Management","f":"2026-11-24"},
-    "6270483004": {"t":"Developer Experiences Manager","f":"2026-11-25"}
+    "6270483004": {"t":"Developer Experiences Manager","f":"2026-11-25"},
+    "6273062004": {"t":"Security Software Engineer, Detection & Response","f":"2026-11-30"}
   }
 }

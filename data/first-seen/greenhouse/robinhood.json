@@ -245,13 +245,14 @@
     "8394397": {"t":"Executive Sourcer","f":"2026-11-20"},
     "8399778": {"t":"Crypto Compliance Senior Lead","f":"2026-11-19"},
     "8400286": {"t":"Events Marketing Manager","f":"2026-11-21"},
-    "8400293": {"t":"Marketing Program Manager","f":"2026-11-23"},
+    "8400293": {"t":"Marketing Program Manager","f":"2026-11-23","g":"2026-11-30"},
     "8402660": {"t":"Manager of Crypto Accounting","f":"2026-11-25"},
     "8402673": {"t":"Internal Audit Manager","f":"2026-11-21"},
     "8402939": {"t":"Senior Technical Recruiter, GenEng","f":"2026-11-20","g":"2026-11-25"},
     "8404475": {"t":"Education Lead","f":"2026-11-21"},
     "8404511": {"t":"Finance & Strategy Senior Manager","f":"2026-11-25"},
     "8411973": {"t":"Senior Performance Marketing Manager","f":"2026-11-25"},
-    "8412800": {"t":"Staff Software Engineer, Observability","f":"2026-11-25"}
+    "8412800": {"t":"Staff Software Engineer, Observability","f":"2026-11-25"},
+    "8430351": {"t":"Physical Security Operations Lead","f":"2026-11-30"}
   }
 }
