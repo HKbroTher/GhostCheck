@@ -6,10 +6,10 @@
   "jobs": {
     "6330377": {"t":"Infrastructure Software Engineer","f":"2026-10-24","g":"2026-11-16"},
     "6333181": {"t":"Senior Infrastructure Software Engineer","f":"2026-11-20"},
-    "6449729": {"t":"Full Stack Product Software Engineer","f":"2026-10-30"},
+    "6449729": {"t":"Full Stack Product Software Engineer","f":"2026-10-30","g":"2026-12-02"},
     "7172701": {"t":"Backend Product Software Engineer","f":"2026-10-29"},
     "7172713": {"t":"Infrastructure Software Engineer","f":"2026-11-07"},
-    "7172839": {"t":"Full Stack Product Software Engineer","f":"2026-10-30"},
+    "7172839": {"t":"Full Stack Product Software Engineer","f":"2026-10-30","g":"2026-12-02"},
     "7752226": {"t":"Backend Product Software Engineer","f":"2026-10-30"},
     "7752395": {"t":"Infrastructure Software Engineer","f":"2026-10-29","g":"2026-11-13"},
     "7758123": {"t":"Infrastructure Software Engineer","f":"2026-11-13"},
@@ -52,6 +52,8 @@
     "8328516": {"t":"Application Security Engineer","f":"2026-11-13"},
     "8328519": {"t":"Senior Atlassian Cloud Engineer, Jira Service Management","f":"2026-11-19"},
     "8328520": {"t":"Senior Atlassian Cloud Engineer, Jira Service Management","f":"2026-11-19"},
+    "8328529": {"t":"Senior Atlassian Cloud Engineer, Jira Service Management","f":"2026-12-02"},
+    "8328530": {"t":"Senior Atlassian Cloud Engineer, Jira Service Management","f":"2026-12-02"},
     "8328534": {"t":"Security Engineer, IAM","f":"2026-11-11"},
     "8328537": {"t":"Security Engineer, IAM","f":"2026-11-11"},
     "8328546": {"t":"Senior Security Engineer, AI Security","f":"2026-11-11"},
@@ -62,8 +64,8 @@
     "8328573": {"t":"Security Engineer, Offensive Security","f":"2026-11-24"},
     "8353167": {"t":"Senior Account Executive - ANZ","f":"2026-11-16"},
     "8356282": {"t":"Director, Data Science & Engineering, Finance","f":"2026-11-06"},
-    "8356674": {"t":"GTM Program Manager","f":"2026-11-11"},
-    "8356675": {"t":"GTM Program Manager","f":"2026-11-11"},
+    "8356674": {"t":"GTM Program Manager","f":"2026-11-11","g":"2026-12-02"},
+    "8356675": {"t":"GTM Program Manager","f":"2026-11-11","g":"2026-12-02"},
     "8356939": {"t":"Senior Client Platform Engineer, Endpoint Platform & Automation","f":"2026-11-13"},
     "8356941": {"t":"Senior Client Platform Engineer, Endpoint Platform & Automation","f":"2026-11-13"},
     "8356942": {"t":"Senior Client Platform Engineer, Endpoint Platform & Automation","f":"2026-11-13"},
@@ -80,7 +82,11 @@
     "8381086": {"t":"Senior Oracle Functional Lead - Record to Report","f":"2026-11-19"},
     "8386724": {"t":"Financial Reporting & Technical Accounting Sr Analyst","f":"2026-11-24"},
     "8386725": {"t":"Financial Reporting & Technical Accounting Sr Analyst","f":"2026-11-24"},
-    "8393442": {"t":"APJ Communications Lead","f":"2026-11-20","g":"2026-11-24"},
-    "8394046": {"t":"Infrastructure Software Engineer, Orchestration","f":"2026-11-19"}
+    "8393442": {"t":"APJ Communications Lead","f":"2026-11-20"},
+    "8394046": {"t":"Infrastructure Software Engineer, Orchestration","f":"2026-11-19"},
+    "8404838": {"t":"Product Designer","f":"2026-12-02"},
+    "8404841": {"t":"Product Designer","f":"2026-12-02"},
+    "8412492": {"t":"Product Marketing Manager, Dropbox Platform","f":"2026-12-02"},
+    "8412493": {"t":"Product Marketing Manager, DBX Platforms","f":"2026-12-02"}
   }
 }

@@ -67,7 +67,7 @@
     "8088710": {"t":"Staff Product Manager, Moderation","f":"2026-10-24","g":"2026-11-19"},
     "8089959": {"t":"3rd Party Partnerships Manager - Signals","f":"2026-10-24","g":"2026-10-27"},
     "8090680": {"t":"Senior Site Reliability Engineer, Ads","f":"2026-10-24","g":"2026-11-18"},
-    "8094985": {"t":"Machine Learning Manager, Feed Relevance (Retrieval)","f":"2026-10-24"},
+    "8094985": {"t":"Machine Learning Manager, Feed Relevance (Retrieval)","f":"2026-10-24","g":"2026-12-02"},
     "8095009": {"t":"Machine Learning Manager, Feed Ecosystems","f":"2026-10-24"},
     "8095476": {"t":"Engineering Manager, Notifications Platform","f":"2026-10-24","g":"2026-10-30"},
     "8100220": {"t":"Senior Software Engineer, Media Creation","f":"2026-10-24","g":"2026-11-12"},
@@ -178,8 +178,9 @@
     "8318010": {"t":"Manager, EMEA Community (Contract)","f":"2026-10-24"},
     "8319536": {"t":"Machine Learning Engineering Manager -  Core Ads Ranking","f":"2026-10-27","g":"2026-11-06"},
     "8319655": {"t":"Software Engineer, Ad Signals","f":"2026-10-25","g":"2026-11-26"},
-    "8319764": {"t":"Staff Program Manager, Human & LLM Data Annotation Operations","f":"2026-10-31"},
+    "8319764": {"t":"Staff Program Manager, Human & LLM Data Annotation Operations","f":"2026-10-31","g":"2026-12-02"},
     "8329278": {"t":"Client Partner, Mid-Market Sales (B2B Services - Acquisitions)","f":"2026-10-29","g":"2026-11-13"},
+    "8329520": {"t":"Engineering Manager, Brand Safety & Verification","f":"2026-12-02"},
     "8330450": {"t":"Engineering Manager, Ads Product Catalogs","f":"2026-10-28"},
     "8330469": {"t":"Engineering Manager, Ads Product Catalogs","f":"2026-10-28"},
     "8331341": {"t":"Senior Software Engineer, Infrastructure Engineering","f":"2026-10-29"},
@@ -222,6 +223,7 @@
     "8411613": {"t":"Senior Software Engineer, AI & Science Platform","f":"2026-11-23"},
     "8411910": {"t":"Senior Client Account Manager, Large Customer Sales (Financial Services)","f":"2026-11-26"},
     "8414836": {"t":"Lower Funnel Product Adoption Strategist","f":"2026-11-25"},
-    "8415553": {"t":"Software Engineer, Ads","f":"2026-11-26"}
+    "8415553": {"t":"Software Engineer, Ads","f":"2026-11-26"},
+    "8417622": {"t":"Senior Manager, Revenue Strategy & Operations","f":"2026-12-02"}
   }
 }
