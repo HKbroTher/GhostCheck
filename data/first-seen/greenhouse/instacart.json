@@ -14,7 +14,7 @@
     "7572155": {"t":"Sales Associate","f":"2026-10-24"},
     "7712406": {"t":"Retention Sales Development Representative II","f":"2026-10-24","g":"2026-12-02"},
     "7778693": {"t":"Staff Software Engineer,  Data Governance & Foundations","f":"2026-10-24"},
-    "7793089": {"t":"Senior Machine Learning Engineer, Operations Research","f":"2026-10-24"},
+    "7793089": {"t":"Senior Machine Learning Engineer, Operations Research","f":"2026-10-24","g":"2026-12-04"},
     "7793391": {"t":"Senior Applied Scientist II, Ads Optimization","f":"2026-10-24"},
     "7871823": {"t":"Director of Customer Success","f":"2026-10-24"},
     "7871825": {"t":"Director of Customer Success","f":"2026-10-24"},
@@ -115,7 +115,7 @@
     "8275403": {"t":"Senior Manager, CPG Customer Success","f":"2026-10-24"},
     "8281405": {"t":"Product Manager, Ad Formats","f":"2026-10-24"},
     "8281407": {"t":"Product Manager, Ad Formats","f":"2026-10-24"},
-    "8281965": {"t":"Senior Software Engineer II, Ads Data Solutions Engineering","f":"2026-10-24"},
+    "8281965": {"t":"Senior Software Engineer II, Ads Data Solutions Engineering","f":"2026-10-24","g":"2026-12-04"},
     "8282526": {"t":"Senior Financial Insights Analyst","f":"2026-10-24","g":"2026-11-04"},
     "8282591": {"t":"Senior Financial Insights Analyst","f":"2026-10-24","g":"2026-11-04"},
     "8282600": {"t":"Director, Ads Product Marketing","f":"2026-10-24","g":"2026-11-12"},
@@ -128,7 +128,7 @@
     "8304279": {"t":"Senior Software Engineer II - Enterprise Foundations","f":"2026-10-24"},
     "8304487": {"t":"Senior Software Engineer - Ads Manager","f":"2026-10-24","g":"2026-11-14"},
     "8304802": {"t":"Associate Manager, Influencer Marketing","f":"2026-10-24","g":"2026-10-28"},
-    "8304832": {"t":"Social Content Producer","f":"2026-10-24","g":"2026-11-20"},
+    "8304832": {"t":"Social Content Producer","f":"2026-10-24"},
     "8315996": {"t":"Senior Software Engineer, Fulfillment","f":"2026-10-27"},
     "8336857": {"t":"Bilingual Customer Experience T3 Specialist (Spanish)","f":"2026-10-31"},
     "8336883": {"t":"Customer Experience T3 Specialist","f":"2026-10-31","g":"2026-11-10"},
@@ -180,6 +180,12 @@
     "8417827": {"t":"Ads Ops, Off Platform, Manager","f":"2026-11-26"},
     "8439295": {"t":"Senior Credit and Collections Associate","f":"2026-12-03"},
     "8439829": {"t":"Senior Software Engineer II, Ads Data Solutions Engineering","f":"2026-12-03"},
-    "8439830": {"t":"Senior Software Engineer II - Ads Quality","f":"2026-12-03"}
+    "8439830": {"t":"Senior Software Engineer II - Ads Quality","f":"2026-12-03"},
+    "8443244": {"t":"Sales Executive II, Strategic","f":"2026-12-04"},
+    "8443378": {"t":"Software Engineer II - Core Experience, Growth","f":"2026-12-04"},
+    "8444141": {"t":"Senior Software Engineer II - Ads Data Solutions Engineering","f":"2026-12-04"},
+    "8444149": {"t":"Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team","f":"2026-12-04"},
+    "8444160": {"t":"Senior Technical Account Manager","f":"2026-12-04"},
+    "8444238": {"t":"Global Security & Risk Management Program Manager","f":"2026-12-04"}
   }
 }

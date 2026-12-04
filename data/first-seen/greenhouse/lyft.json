@@ -53,7 +53,7 @@
     "8733597002": {"t":"Data Scientist - Algorithms, Mapping","f":"2026-10-24"},
     "8733655002": {"t":"Associate Operations Manager","f":"2026-10-24"},
     "8734166002": {"t":"Workforce Management (WFM) Forecasting Analyst","f":"2026-10-24"},
-    "8743132002": {"t":"Enterprise Account Manager","f":"2026-10-24"},
+    "8743132002": {"t":"Enterprise Account Manager","f":"2026-10-24","g":"2026-12-04"},
     "8743231002": {"t":"Senior Software Engineer – Mapping & Geospatial Systems","f":"2026-10-24"},
     "8743240002": {"t":"Financial Analyst","f":"2026-10-24","g":"2026-10-29"},
     "8743465002": {"t":"Analyste Financier","f":"2026-10-24","g":"2026-10-29"},
@@ -76,7 +76,7 @@
     "8772594002": {"t":"Software Engineer","f":"2026-10-24","g":"2026-11-22"},
     "8772602002": {"t":"Business Systems Engineer","f":"2026-10-24","g":"2026-11-17"},
     "8772604002": {"t":"Global Supply Manager","f":"2026-10-24","g":"2026-11-22"},
-    "8777403002": {"t":"Enterprise Account Manager","f":"2026-10-24"},
+    "8777403002": {"t":"Enterprise Account Manager","f":"2026-10-24","g":"2026-12-04"},
     "8779925002": {"t":"Manufacturing Test Engineer, Lyft Urban Solutions","f":"2026-10-24","g":"2026-10-29"},
     "8779927002": {"t":"Ingénieur de Test en Fabrication, Solutions Urbains de Lyft","f":"2026-10-24","g":"2026-10-29"},
     "8779945002": {"t":"Associate Counsel, Employment","f":"2026-10-24","g":"2026-11-14"},
@@ -120,7 +120,7 @@
     "8817974002": {"t":"PhD Machine Learning Software Engineer Intern (Summer 2027)","f":"2026-10-24"},
     "8821337002": {"t":"Senior Product Manager, Customer Care AI","f":"2026-10-24","g":"2026-11-13"},
     "8827588002": {"t":"Program Manager, AV Operational Excellence","f":"2026-10-24","g":"2026-11-10"},
-    "8828273002": {"t":"Software Engineer, Driver Experience","f":"2026-10-24"},
+    "8828273002": {"t":"Software Engineer, Driver Experience","f":"2026-10-24","g":"2026-12-04"},
     "8831430002": {"t":"Senior Software Engineer, Rider","f":"2026-10-24"},
     "8834157002": {"t":"VP, People","f":"2026-10-24","g":"2026-12-02"},
     "8838923002": {"t":"Sr. Manager, GTM Strategy & Sales Packaging","f":"2026-10-24","g":"2026-11-09"},
@@ -271,7 +271,11 @@
     "8966058002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
     "8966062002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
     "8966127002": {"t":"Partenaire commercial exécutif","f":"2026-12-03"},
+    "8967056002": {"t":"Field Trainer, AV Repair Operations","f":"2026-12-04"},
     "8967678002": {"t":"Staff Engineer, Luxury","f":"2026-12-02"},
-    "8968566002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-03"}
+    "8968566002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-03"},
+    "8969133002": {"t":"Autonomous Vehicle Technician Training Manager","f":"2026-12-04"},
+    "8971629002": {"t":"Program Manager, AV Operations Launch","f":"2026-12-04"},
+    "8971632002": {"t":"Autonomous Vehicle Service Associate","f":"2026-12-04"}
   }
 }

@@ -51,7 +51,7 @@
     "8810661002": {"t":"Senior Creative, Social","f":"2026-10-24"},
     "8827944002": {"t":"Senior Product Manager, Learning","f":"2026-10-24"},
     "8851677002": {"t":"Ad Sales Lead, Programmatic","f":"2026-10-24"},
-    "8858331002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24"},
+    "8858331002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24","g":"2026-12-04"},
     "8858333002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24"},
     "8863967002": {"t":"Illustrator, Intern","f":"2026-10-24","g":"2026-11-07"},
     "8875080002": {"t":"Staff Technical Program Manager, Growth","f":"2026-10-24"},
@@ -83,6 +83,10 @@
     "8960882002": {"t":"Senior Data Scientist, Forecasting","f":"2026-11-25"},
     "8962924002": {"t":"Principal AI Research Engineer","f":"2026-11-26"},
     "8962987002": {"t":"Senior Product Manager, Growth ML","f":"2026-12-03"},
-    "8967441002": {"t":"Director of Learning Design, Language Learning","f":"2026-12-02"}
+    "8967441002": {"t":"Director of Learning Design, Language Learning","f":"2026-12-02"},
+    "8969846002": {"t":"Lead Strategic Engagement Manager, Mexico","f":"2026-12-04"},
+    "8970778002": {"t":"Senior Engineering Manager, Client Platform - Application Stability and Performance","f":"2026-12-04"},
+    "8971726002": {"t":"Manager, Strategy and Business Operations","f":"2026-12-04"},
+    "8971749002": {"t":"Learning Designer, Indian Languages","f":"2026-12-04"}
   }
 }
