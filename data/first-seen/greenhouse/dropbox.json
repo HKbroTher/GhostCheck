@@ -63,7 +63,7 @@
     "8328568": {"t":"Security Engineer, Offensive Security","f":"2026-11-24"},
     "8328573": {"t":"Security Engineer, Offensive Security","f":"2026-11-24"},
     "8353167": {"t":"Senior Account Executive - ANZ","f":"2026-11-16"},
-    "8356282": {"t":"Director, Data Science & Engineering, Finance","f":"2026-11-06"},
+    "8356282": {"t":"Director, Data Science & Engineering, Finance","f":"2026-11-06","g":"2026-12-05"},
     "8356674": {"t":"GTM Program Manager","f":"2026-11-11","g":"2026-12-02"},
     "8356675": {"t":"GTM Program Manager","f":"2026-11-11","g":"2026-12-02"},
     "8356939": {"t":"Senior Client Platform Engineer, Endpoint Platform & Automation","f":"2026-11-13"},
@@ -98,6 +98,8 @@
     "8411604": {"t":"Customer Success Business Operations Manager","f":"2026-12-03"},
     "8411607": {"t":"Technical Account Manager","f":"2026-12-04"},
     "8411611": {"t":"Technical Account Manager","f":"2026-12-04"},
+    "8411745": {"t":"Senior Field Event Marketing Manager","f":"2026-12-05"},
+    "8411746": {"t":"Senior Field Event Marketing Manager","f":"2026-12-05"},
     "8412492": {"t":"Product Marketing Manager, Dropbox Platform","f":"2026-12-02"},
     "8412493": {"t":"Product Marketing Manager, DBX Platforms","f":"2026-12-02"},
     "8417456": {"t":"Research Operations Lead","f":"2026-12-03"},
@@ -106,8 +108,11 @@
     "8427990": {"t":"Developer Marketing Manager, Campaigns & Ecosystem","f":"2026-12-03"},
     "8430006": {"t":"Senior Venture Capital & Private Equity Partnerships Manager","f":"2026-12-03"},
     "8430013": {"t":"Senior Business Development Manager","f":"2026-12-03"},
+    "8430025": {"t":"Senior Developer Support Engineer, Object Storage","f":"2026-12-05"},
+    "8430026": {"t":"Senior Developer Support Engineer, Object Storage","f":"2026-12-05"},
     "8430062": {"t":"Senior Product Manager, Web Experience","f":"2026-12-03"},
     "8430063": {"t":"Senior Product Manager, Web Experience","f":"2026-12-03"},
-    "8430106": {"t":"Strategic Account Executive, DBX Platform","f":"2026-12-04"}
+    "8430106": {"t":"Strategic Account Executive, DBX Platform","f":"2026-12-04"},
+    "8431856": {"t":"Compliance Program Manager","f":"2026-12-05"}
   }
 }

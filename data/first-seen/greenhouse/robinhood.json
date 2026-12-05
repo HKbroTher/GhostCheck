@@ -183,7 +183,7 @@
     "8289327": {"t":"Knowledge & Operational Readiness Specialist","f":"2026-10-30","g":"2026-11-03"},
     "8289388": {"t":"Senior iOS Engineer, Crypto Trading","f":"2026-10-24"},
     "8289855": {"t":"Trading Specialist","f":"2026-10-27","g":"2026-11-24"},
-    "8301728": {"t":"Technical Program Manager","f":"2026-10-24"},
+    "8301728": {"t":"Technical Program Manager","f":"2026-10-24","g":"2026-12-05"},
     "8302220": {"t":"Staff iOS Engineer, Trading Tools","f":"2026-10-24","g":"2026-11-07"},
     "8302244": {"t":"Staff Web Engineer, Advisory Products","f":"2026-10-24"},
     "8302496": {"t":"Campus Operations Manager","f":"2026-10-24","g":"2026-10-31"},
@@ -231,6 +231,7 @@
     "8357023": {"t":"Fraud and Disputes Vendor Management Specialist","f":"2026-11-11"},
     "8357464": {"t":"Corporate Finance Intern (Summer 2027)","f":"2026-11-14"},
     "8357602": {"t":"Customer Experience Team Lead, RHM Executive Office","f":"2026-11-06"},
+    "8359804": {"t":"Senior Manager of Compliance, CCO Robinhood Singapore","f":"2026-12-05"},
     "8367410": {"t":"Futures Compliance Senior Specialist","f":"2026-11-14","g":"2026-11-24"},
     "8368338": {"t":"Senior Technical Recruiter, Data","f":"2026-11-11"},
     "8368340": {"t":"Senior Technical Recruiter, Data","f":"2026-11-11"},
@@ -257,7 +258,7 @@
     "8404511": {"t":"Senior Finance & Strategy Senior Manager","f":"2026-11-25"},
     "8406591": {"t":"Software Engineer, Agentic Trading","f":"2026-12-03"},
     "8406644": {"t":"Product Design Intern (Summer 2027)","f":"2026-12-02"},
-    "8411973": {"t":"Senior Performance Marketing Manager","f":"2026-11-25","g":"2026-12-04"},
+    "8411973": {"t":"Senior Performance Marketing Manager, SEM","f":"2026-11-25"},
     "8412429": {"t":"Internal Communications Intern (Summer 2027)","f":"2026-12-02"},
     "8412547": {"t":"Internal Audit Intern (Summer 2027)","f":"2026-12-02"},
     "8412800": {"t":"Staff Software Engineer, Observability","f":"2026-11-25"},
@@ -277,6 +278,8 @@
     "8430292": {"t":"External Affairs Intern (Summer 2027)","f":"2026-12-02"},
     "8430351": {"t":"Physical Security Operations Lead","f":"2026-11-30","g":"2026-12-02"},
     "8435003": {"t":"Director of Creative, Performance Marketing","f":"2026-12-04"},
-    "8435532": {"t":"Manager of Cashiering","f":"2026-12-03"}
+    "8435532": {"t":"Manager of Cashiering","f":"2026-12-03"},
+    "8447266": {"t":"Chief Compliance Officer, RH Lithuania","f":"2026-12-05"},
+    "8447883": {"t":"Investor Relations, Senior Manager","f":"2026-12-05"}
   }
 }

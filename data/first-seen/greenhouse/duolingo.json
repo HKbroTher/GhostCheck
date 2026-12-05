@@ -66,7 +66,7 @@
     "8906062002": {"t":"Social Media Content Creator","f":"2026-10-24","g":"2026-10-28"},
     "8917787002": {"t":"Performance Marketing Lead","f":"2026-10-27"},
     "8922037002": {"t":"Illustrator","f":"2026-10-29","g":"2026-11-02"},
-    "8927565002": {"t":"QA Specialist I, Recent Graduate","f":"2026-11-04"},
+    "8927565002": {"t":"QA Specialist I, Recent Graduate","f":"2026-11-04","g":"2026-12-05"},
     "8928712002": {"t":"AI Research Intern (PhD)","f":"2026-11-07"},
     "8929982002": {"t":"VP of Learning Design","f":"2026-11-05"},
     "8932477002": {"t":"Staff Product Manager, Core App Experience","f":"2026-11-06"},
@@ -87,6 +87,7 @@
     "8969846002": {"t":"Lead Strategic Engagement Manager, Mexico","f":"2026-12-04"},
     "8970778002": {"t":"Senior Engineering Manager, Client Platform - Application Stability and Performance","f":"2026-12-04"},
     "8971726002": {"t":"Manager, Strategy and Business Operations","f":"2026-12-04"},
-    "8971749002": {"t":"Learning Designer, Indian Languages","f":"2026-12-04"}
+    "8971749002": {"t":"Learning Designer, Indian Languages","f":"2026-12-04"},
+    "8973067002": {"t":"Staff Product Manager, Conversational AI","f":"2026-12-05"}
   }
 }

@@ -104,7 +104,7 @@
     "8249753": {"t":"Senior Design Program Manager II","f":"2026-10-24","g":"2026-11-11"},
     "8250324": {"t":"Account Manager","f":"2026-10-24"},
     "8250361": {"t":"Commercial Counsel","f":"2026-10-24"},
-    "8257641": {"t":"Bilingual CX Specialist (French)","f":"2026-10-24"},
+    "8257641": {"t":"Bilingual CX Specialist (French)","f":"2026-10-24","g":"2026-12-05"},
     "8263109": {"t":"Senior Manager, Machine Learning Engineering","f":"2026-10-31"},
     "8263161": {"t":"Sales Executive, Mid Market","f":"2026-10-24","g":"2026-12-02"},
     "8265981": {"t":"Director, AI Solutions Strategy & Planning","f":"2026-10-24"},
@@ -178,6 +178,7 @@
     "8415557": {"t":"Staff Software Engineer, Developer Experience","f":"2026-11-25"},
     "8415777": {"t":"Senior Staff Software Engineer, AI Productivity","f":"2026-11-25"},
     "8417827": {"t":"Ads Ops, Off Platform, Manager","f":"2026-11-26"},
+    "8435070": {"t":"Software Engineer II, - Ads","f":"2026-12-05"},
     "8439295": {"t":"Senior Credit and Collections Associate","f":"2026-12-03"},
     "8439829": {"t":"Senior Software Engineer II, Ads Data Solutions Engineering","f":"2026-12-03"},
     "8439830": {"t":"Senior Software Engineer II - Ads Quality","f":"2026-12-03"},
@@ -186,6 +187,11 @@
     "8444141": {"t":"Senior Software Engineer II - Ads Data Solutions Engineering","f":"2026-12-04"},
     "8444149": {"t":"Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team","f":"2026-12-04"},
     "8444160": {"t":"Senior Technical Account Manager","f":"2026-12-04"},
-    "8444238": {"t":"Global Security & Risk Management Program Manager","f":"2026-12-04"}
+    "8444238": {"t":"Global Security & Risk Management Program Manager","f":"2026-12-04","g":"2026-12-05"},
+    "8447856": {"t":"Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team","f":"2026-12-05"},
+    "8448088": {"t":"Retail Partner Lead","f":"2026-12-05"},
+    "8448090": {"t":"Retail Partner Lead","f":"2026-12-05"},
+    "8448620": {"t":"Sr. MarTech Platform Strategist, Integrated Programs","f":"2026-12-05"},
+    "8448622": {"t":"Sr. MarTech Platform Strategist, Integrated Programs","f":"2026-12-05"}
   }
 }

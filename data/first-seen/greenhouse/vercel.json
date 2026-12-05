@@ -15,7 +15,7 @@
     "5624231004": {"t":"Account Executive, Startups, Greenfield","f":"2026-10-24"},
     "5649459004": {"t":"Software Engineer, Trust & Safety","f":"2026-10-24"},
     "5686511004": {"t":"Recruiting Coordinator (Contract)","f":"2026-10-24"},
-    "5691965004": {"t":"Senior Legal Counsel, Product","f":"2026-10-24"},
+    "5691965004": {"t":"Senior Legal Counsel, Product","f":"2026-10-24","g":"2026-12-05"},
     "5701765004": {"t":"Engineering Manager, CDN","f":"2026-10-24","g":"2026-10-31"},
     "5732855004": {"t":"Software Engineer, Website","f":"2026-10-24"},
     "5752684004": {"t":"Forward-Deployed Engineer","f":"2026-10-24"},
@@ -100,7 +100,7 @@
     "6231045004": {"t":"Engineering Director, Vercel for Platforms","f":"2026-10-24"},
     "6231047004": {"t":"Internal Communications Manager","f":"2026-10-24"},
     "6231535004": {"t":"Member of Technical Staff, Financial Data","f":"2026-10-24"},
-    "6231540004": {"t":"Community Manager, Experiential Marketing","f":"2026-10-24"},
+    "6231540004": {"t":"Community Manager, Experiential Marketing","f":"2026-10-24","g":"2026-12-05"},
     "6231864004": {"t":"Account Executive, Commercial","f":"2026-10-24"},
     "6236516004": {"t":"Sales Strategy & Operations, Enterprise","f":"2026-10-28"},
     "6236530004": {"t":"Strategy and Planning Lead","f":"2026-10-28"},
@@ -117,6 +117,7 @@
     "6268187004": {"t":"Director, Partner Marketing","f":"2026-11-21"},
     "6269284004": {"t":"Manager, Technical Account Management","f":"2026-11-24"},
     "6270483004": {"t":"Developer Experiences Manager","f":"2026-11-25"},
-    "6273062004": {"t":"Security Software Engineer, Detection & Response","f":"2026-11-30"}
+    "6273062004": {"t":"Security Software Engineer, Detection & Response","f":"2026-11-30"},
+    "6280828004": {"t":"Marketing Operations Manager","f":"2026-12-05"}
   }
 }

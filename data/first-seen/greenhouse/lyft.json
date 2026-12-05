@@ -170,7 +170,7 @@
     "8896675002": {"t":"Data Scientist","f":"2026-10-24","g":"2026-10-30"},
     "8896679002": {"t":"Software Engineer","f":"2026-10-24","g":"2026-10-30"},
     "8896685002": {"t":"Data Analyst","f":"2026-10-24","g":"2026-10-30"},
-    "8900188002": {"t":"Android Engineer, Luxury","f":"2026-10-24"},
+    "8900188002": {"t":"Android Engineer, Luxury","f":"2026-10-24","g":"2026-12-05"},
     "8900191002": {"t":"Program Manager, AV Safety Policy & Programs","f":"2026-10-24"},
     "8900209002": {"t":"Staff Engineer, Luxury","f":"2026-10-24","g":"2026-11-18"},
     "8900349002": {"t":"Program Manager, AV Safety Policy & Programs","f":"2026-10-24"},
@@ -275,7 +275,12 @@
     "8967678002": {"t":"Staff Engineer, Luxury","f":"2026-12-02"},
     "8968566002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-03"},
     "8969133002": {"t":"Autonomous Vehicle Technician Training Manager","f":"2026-12-04"},
+    "8971149002": {"t":"Staff Engineer, Luxury","f":"2026-12-05"},
+    "8971623002": {"t":"Senior Program Manager, SCC","f":"2026-12-05"},
+    "8971624002": {"t":"Data Engineer - Corporate Data, Analytics & AI","f":"2026-12-05"},
     "8971629002": {"t":"Program Manager, AV Operations Launch","f":"2026-12-04"},
-    "8971632002": {"t":"Autonomous Vehicle Service Associate","f":"2026-12-04"}
+    "8971632002": {"t":"Autonomous Vehicle Service Associate","f":"2026-12-04"},
+    "8971779002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"},
+    "8971800002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"}
   }
 }
