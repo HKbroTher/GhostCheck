@@ -125,8 +125,8 @@
     "8211366": {"t":"Social Media Manager, Brand & Influencers","f":"2026-10-24"},
     "8214383": {"t":"Staff Software Engineer, AI Security","f":"2026-10-24"},
     "8214553": {"t":"Fraud Investigator","f":"2026-10-24","g":"2026-10-31"},
-    "8220699": {"t":"Data Solutions & Analytics Senior Analyst","f":"2026-10-24"},
-    "8220730": {"t":"Senior Content Designer","f":"2026-10-24"},
+    "8220699": {"t":"Data Solutions & Analytics Senior Analyst","f":"2026-10-24","g":"2026-12-06"},
+    "8220730": {"t":"Senior Content Designer","f":"2026-10-24","g":"2026-12-06"},
     "8220757": {"t":"Software Engineer, AI Security","f":"2026-11-03","g":"2026-11-04"},
     "8223546": {"t":"Director of Engineering, Brokerage Platform","f":"2026-10-24","g":"2026-11-05"},
     "8224751": {"t":"Overnight Customer Experience Representative, Active Trader","f":"2026-10-24"},
@@ -279,7 +279,7 @@
     "8430351": {"t":"Physical Security Operations Lead","f":"2026-11-30","g":"2026-12-02"},
     "8435003": {"t":"Director of Creative, Performance Marketing","f":"2026-12-04"},
     "8435532": {"t":"Manager of Cashiering","f":"2026-12-03"},
-    "8447266": {"t":"Chief Compliance Officer, RH Lithuania","f":"2026-12-05"},
+    "8447266": {"t":"Chief Compliance Officer, RH Lithuania","f":"2026-12-05","g":"2026-12-06"},
     "8447883": {"t":"Investor Relations, Senior Manager","f":"2026-12-05"}
   }
 }
