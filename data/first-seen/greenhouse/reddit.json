@@ -147,7 +147,7 @@
     "8249259": {"t":"Chief of Staff, Global Sales","f":"2026-10-24"},
     "8249469": {"t":"Lead Client Partner, Global Strategic Accounts (Tech)","f":"2026-10-24","g":"2026-11-06"},
     "8250389": {"t":"Staff Machine Learning Engineer, Ads Creative Effectiveness","f":"2026-10-24"},
-    "8256326": {"t":"Engineering Manager, Knowledge Graph Platform","f":"2026-10-24"},
+    "8256326": {"t":"Engineering Manager, Knowledge Graph Platform","f":"2026-10-24","g":"2026-12-07"},
     "8257083": {"t":"Lead Client Partner, Large Customer Sales (Restaurants & Drinks)","f":"2026-10-24","g":"2026-11-20"},
     "8263374": {"t":"Senior iOS Software Engineer, Consumer Engineering","f":"2026-10-24"},
     "8263407": {"t":"Senior Android Software Engineer, Consumer Engineering","f":"2026-10-24"},
@@ -246,11 +246,16 @@
     "8444076": {"t":"Engineering Manager, Ad Formats Foundation","f":"2026-12-04"},
     "8444116": {"t":"Client Account Executive, Mid-Market (B2C Services)","f":"2026-12-05"},
     "8444505": {"t":"Senior Client Account Executive, Mid-Market (Shopping Goods)","f":"2026-12-05"},
+    "8445428": {"t":"Senior Product Security Engineer","f":"2026-12-07"},
     "8446490": {"t":"Senior Account Executive App Dev, APAC","f":"2026-12-04"},
     "8446492": {"t":"Senior Client Account Manager App Dev, APAC","f":"2026-12-04"},
     "8446496": {"t":"Senior Client Partner App Dev, APAC","f":"2026-12-04"},
     "8446502": {"t":"Senior Manager App Dev, APAC","f":"2026-12-04"},
     "8446546": {"t":"Senior Manager, Growth Marketing Strategy & Analytics","f":"2026-12-04"},
-    "8448397": {"t":"Senior Client Account Executive, Mid-Market (B2C Services)","f":"2026-12-05"}
+    "8448397": {"t":"Senior Client Account Executive, Mid-Market (B2C Services)","f":"2026-12-05"},
+    "8456313": {"t":"Manager, Mid-Market Sales (Benelux)","f":"2026-12-07"},
+    "8456316": {"t":"Manager, Mid-Market Sales (DACH)","f":"2026-12-07"},
+    "8456318": {"t":"Senior Client Account Executive, Mid-Market - UK","f":"2026-12-07"},
+    "8456475": {"t":"Client Account Manager, Mid-Market, Benelux (Acquisitions)","f":"2026-12-07"}
   }
 }

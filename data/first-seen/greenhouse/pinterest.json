@@ -46,7 +46,7 @@
     "7838577": {"t":"Software Engineer Intern 2027 (USA)","f":"2026-10-24","g":"2026-12-04"},
     "7838591": {"t":"University Grad Software Engineer 2027 (USA)","f":"2026-10-24","g":"2026-11-30"},
     "7921160": {"t":"Sr. Technical Support Engineer","f":"2026-10-28","g":"2026-11-11"},
-    "7940537": {"t":"Staff Product Manager, App Install","f":"2026-11-12"},
+    "7940537": {"t":"Staff Product Manager, App Install","f":"2026-11-12","g":"2026-12-07"},
     "7957635": {"t":"Manager II, Engineering, Serving Infrastructure","f":"2026-10-24","g":"2026-12-04"},
     "7959458": {"t":"Staff Product Manager, Programmatic Ads","f":"2026-10-24","g":"2026-12-05"},
     "7985302": {"t":"Staff Product Manager, Ads Quality Ranking","f":"2026-10-24"},
@@ -169,7 +169,7 @@
     "8247248": {"t":"Senior Manager, Integrated Marketing Manager","f":"2026-10-24"},
     "8247774": {"t":"Sr. Client Partner (Fixed Term Contract)","f":"2026-10-24","g":"2026-10-30"},
     "8247874": {"t":"Sr. Staff Qualitative Product Researcher, Ads","f":"2026-10-31"},
-    "8248057": {"t":"Staff Qualitative Product Researcher, Ads Integrity","f":"2026-10-31"},
+    "8248057": {"t":"Staff Qualitative Product Researcher, Ads Integrity","f":"2026-10-31","g":"2026-12-07"},
     "8249279": {"t":"Sr. Product Designer - Measurement, Data, & AI","f":"2026-11-07"},
     "8249643": {"t":"Lead Client Partner, Beauty - Global Accounts","f":"2026-10-24","g":"2026-11-04"},
     "8257181": {"t":"Engineering Manager II, Runtime Services","f":"2026-10-28","g":"2026-11-13"},
@@ -256,6 +256,7 @@
     "8395884": {"t":"Sr. Manager, Ads Product Marketing","f":"2026-11-18"},
     "8396724": {"t":"Administrative Business Partner I - Engineering, Product and Design","f":"2026-11-18","g":"2026-11-30"},
     "8399210": {"t":"Client Account Manager II, Travel","f":"2026-11-25"},
+    "8400488": {"t":"Industry Manager II, Food","f":"2026-12-07"},
     "8401528": {"t":"Global Privacy Operations Manager","f":"2026-11-24","g":"2026-12-04"},
     "8402791": {"t":"Sr. Counsel - Product, Engineering & AI","f":"2026-11-20"},
     "8410813": {"t":"Sr. Client Partner","f":"2026-11-26"},
@@ -263,6 +264,7 @@
     "8414600": {"t":"Data Science Manager II, Content","f":"2026-12-04"},
     "8430190": {"t":"Payroll Analyst II, Americas","f":"2026-12-04"},
     "8442775": {"t":"Sr. Industry Manager, Food","f":"2026-12-04"},
+    "8443043": {"t":"Software Engineer Intern, AI Enablement (USA)","f":"2026-12-07"},
     "8450284": {"t":"Senior Client Account Manager  (eCommerce) - Greater China Region","f":"2026-12-05"},
     "8450299": {"t":"Sr  Client Account Manager (Entertainment App) - Greater China Region","f":"2026-12-05"}
   }

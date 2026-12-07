@@ -74,7 +74,7 @@
     "6118332004": {"t":"Manager, Distribution Partnerships","f":"2026-10-24"},
     "6119781004": {"t":"Product Manager, Acquisition","f":"2026-10-24","g":"2026-11-03"},
     "6122269004": {"t":"Inside Sales Representative (Berlin, Germany)","f":"2026-10-24","g":"2026-11-24"},
-    "6124232004": {"t":"Senior Manager, Enterprise Sales (London, United Kingdom)","f":"2026-10-24"},
+    "6124232004": {"t":"Senior Manager, Enterprise Sales (London, United Kingdom)","f":"2026-10-24","g":"2026-12-07"},
     "6126976004": {"t":"Product Designer, CMS","f":"2026-10-24"},
     "6130540004": {"t":"Senior Program Manager, Scale Onboarding (London, United Kingdom)","f":"2026-10-24","g":"2026-10-28"},
     "6130557004": {"t":"Senior Customer Enablement Manager (London, United Kingdom)","f":"2026-10-24","g":"2026-10-27"},
@@ -137,7 +137,7 @@
     "6223155004": {"t":"Compliance Engineer","f":"2026-10-24","g":"2026-12-02"},
     "6223657004": {"t":"Manager, Software Engineering - Production Engineering","f":"2026-10-24"},
     "6223693004": {"t":"Manager, Solutions Consulting","f":"2026-10-24"},
-    "6223879004": {"t":"Product Support Specialist (Bengaluru, India)","f":"2026-10-24"},
+    "6223879004": {"t":"Product Support Specialist (Bengaluru, India)","f":"2026-10-24","g":"2026-12-07"},
     "6224085004": {"t":"Senior Counsel (London, United Kingdom)","f":"2026-11-02"},
     "6224661004": {"t":"Manager, Software Engineering - External Platform","f":"2026-10-24"},
     "6225172004": {"t":"Senior Solutions Consultant (Seoul, South Korea)","f":"2026-10-24"},
@@ -169,7 +169,7 @@
     "6238015004": {"t":"PhD Intern, Security Engineer (2027)","f":"2026-10-29"},
     "6238252004": {"t":"Sales Recruiter (London, United Kingdom)","f":"2026-10-31"},
     "6238480004": {"t":"Applied Data Researcher","f":"2026-11-13"},
-    "6238506004": {"t":"Manager, Trust & Safety","f":"2026-12-03","g":"2026-12-05"},
+    "6238506004": {"t":"Director, Trust & Safety","f":"2026-12-03"},
     "6239153004": {"t":"People Partner","f":"2026-11-04"},
     "6239628004": {"t":"Technical Recruiter (London, United Kingdom)","f":"2026-11-03"},
     "6239959004": {"t":"Senior Account Executive - Figma Weave","f":"2026-11-07"},
@@ -202,8 +202,10 @@
     "6266099004": {"t":"Manager, Brand - Figma Weave (Tel Aviv, Israel)","f":"2026-12-02","g":"2026-12-03"},
     "6266114004": {"t":"Motion Designer - Figma Weave (Tel Aviv, Israel)","f":"2026-12-02"},
     "6266479004": {"t":"Product Manager, Billing","f":"2026-11-21"},
+    "6270797004": {"t":"Account Executive, Enterprise (Seoul, South Korea)","f":"2026-12-07"},
     "6274152004": {"t":"Director, Marketing (London, United Kingdom)","f":"2026-12-04"},
     "6274158004": {"t":"Executive Assistant, Engineering","f":"2026-12-02"},
-    "6276865004": {"t":"Product Partner Manager, Emerging & Enterprise","f":"2026-12-04"}
+    "6276865004": {"t":"Product Partner Manager, Emerging & Enterprise","f":"2026-12-04"},
+    "6277088004": {"t":"Director, Creative Brand Expression","f":"2026-12-07"}
   }
 }
