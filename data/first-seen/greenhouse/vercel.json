@@ -7,6 +7,7 @@
     "5039945004": {"t":"Business Development Representative, Majors","f":"2026-10-24"},
     "5042166004": {"t":"Commercial Account Executive, Greenfield","f":"2026-10-24"},
     "5042174004": {"t":"Enterprise Account Executive","f":"2026-10-24"},
+    "5065840004": {"t":"Business Development Representative, Commercial","f":"2026-12-08"},
     "5179639004": {"t":"Software Engineer, CDN","f":"2026-10-24"},
     "5428982004": {"t":"Software Engineer, Observability","f":"2026-10-24","g":"2026-11-05"},
     "5430088004": {"t":"Software Engineer, Backend","f":"2026-10-24","g":"2026-11-05"},
@@ -25,6 +26,7 @@
     "5796302004": {"t":"Solutions Architect","f":"2026-10-24"},
     "5798406004": {"t":"Software Engineer, AI Gateway","f":"2026-10-24"},
     "5806749004": {"t":"Solutions Architect","f":"2026-10-24"},
+    "5807654004": {"t":"Account Executive, Startups, Install Base (APAC)","f":"2026-12-08"},
     "5822513004": {"t":"Business Development Representative, Startups","f":"2026-10-31","g":"2026-11-06"},
     "5825469004": {"t":"Strategic Cloud Partnerships Lead","f":"2026-10-24"},
     "5841911004": {"t":"Account Executive, Majors (APAC)","f":"2026-10-24"},
@@ -87,7 +89,7 @@
     "6201403004": {"t":"Senior Recruiter","f":"2026-10-24"},
     "6205772004": {"t":"Product Manager, Dashboard","f":"2026-10-24"},
     "6207796004": {"t":"Software Engineer, Tasks","f":"2026-10-24"},
-    "6208037004": {"t":"Machine Learning Engineer, Trust & Safety","f":"2026-10-24"},
+    "6208037004": {"t":"Machine Learning Engineer, Trust & Safety","f":"2026-10-24","g":"2026-12-08"},
     "6209001004": {"t":"Product Manager, Compute","f":"2026-10-24","g":"2026-12-02"},
     "6209044004": {"t":"Product Manager, Networking + CDN","f":"2026-10-24"},
     "6210353004": {"t":"Product Manager, Software Factory","f":"2026-10-24"},
@@ -118,6 +120,8 @@
     "6269284004": {"t":"Manager, Technical Account Management","f":"2026-11-24"},
     "6270483004": {"t":"Developer Experiences Manager","f":"2026-11-25"},
     "6273062004": {"t":"Security Software Engineer, Detection & Response","f":"2026-11-30"},
-    "6280828004": {"t":"Marketing Operations Manager","f":"2026-12-05"}
+    "6280828004": {"t":"Marketing Operations Manager","f":"2026-12-05"},
+    "6282412004": {"t":"Senior Finance Engineer","f":"2026-12-08"},
+    "6284012004": {"t":"Equity Plan Manager","f":"2026-12-08"}
   }
 }

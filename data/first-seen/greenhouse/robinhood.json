@@ -75,7 +75,7 @@
     "8120681": {"t":"Data Solutions & Validation Sr. Specialist","f":"2026-10-24","g":"2026-11-11"},
     "8126312": {"t":"Senior Software Engineer, International","f":"2026-10-24","g":"2026-10-31"},
     "8126314": {"t":"Senior Software Engineer, International","f":"2026-10-24","g":"2026-10-31"},
-    "8142278": {"t":"Senior Staff Software Developer, Core Infrastructure","f":"2026-10-24"},
+    "8142278": {"t":"Senior Staff Software Developer, Core Infrastructure","f":"2026-10-24","g":"2026-12-08"},
     "8142909": {"t":"Senior Engineering Manager - Agent Experience","f":"2026-10-24","g":"2026-11-02"},
     "8144996": {"t":"Crypto Risk Lead","f":"2026-10-24","g":"2026-10-31"},
     "8159896": {"t":"Senior Product Designer, Prediction Markets","f":"2026-10-24"},
@@ -83,7 +83,7 @@
     "8162169": {"t":"Customer Experience Manager, Robinhood Concierge","f":"2026-11-06","g":"2026-11-20"},
     "8162450": {"t":"Sanctions Crypto Investigator","f":"2026-10-28"},
     "8164459": {"t":"Staff Product Manager - Prediction Markets","f":"2026-10-24","g":"2026-10-29"},
-    "8164884": {"t":"Financial Operations Manager","f":"2026-10-24","g":"2026-11-06"},
+    "8164884": {"t":"Financial Operations Manager","f":"2026-10-24"},
     "8164943": {"t":"Senior Software Engineer, Developer Experience (DevX)","f":"2026-10-28","g":"2026-11-24"},
     "8167194": {"t":"Staff Software Engineer, Event Contracts","f":"2026-10-24","g":"2026-12-02"},
     "8167541": {"t":"Senior Applications Engineer, Corporate Infrastructure","f":"2026-10-24","g":"2026-11-07"},
@@ -115,7 +115,7 @@
     "8204521": {"t":"Senior Product Manager, Capital Markets","f":"2026-10-24"},
     "8205083": {"t":"Government Affairs Associate","f":"2026-10-24","g":"2026-11-10"},
     "8205579": {"t":"Engineering Manager, AI Platform & Agentic Apps","f":"2026-10-24"},
-    "8205711": {"t":"Customer Experience Team Lead, Money","f":"2026-11-13"},
+    "8205711": {"t":"Customer Experience Team Lead, Money","f":"2026-11-13","g":"2026-12-08"},
     "8207701": {"t":"Software Engineer, Crypto Expansion","f":"2026-11-03"},
     "8209838": {"t":"Customer Experience Team Lead","f":"2026-10-24"},
     "8210967": {"t":"People Partner","f":"2026-10-24","g":"2026-12-04"},
@@ -280,6 +280,7 @@
     "8435003": {"t":"Director of Creative, Performance Marketing","f":"2026-12-04"},
     "8435532": {"t":"Manager of Cashiering","f":"2026-12-03"},
     "8447266": {"t":"Chief Compliance Officer, RH Lithuania","f":"2026-12-05","g":"2026-12-06"},
-    "8447883": {"t":"Investor Relations, Senior Manager","f":"2026-12-05"}
+    "8447883": {"t":"Investor Relations, Senior Manager","f":"2026-12-05"},
+    "8457531": {"t":"Senior Product Designer, Banking","f":"2026-12-08"}
   }
 }

@@ -100,7 +100,7 @@
     "6166608004": {"t":"Manager, SMB Sales","f":"2026-10-24","g":"2026-11-18"},
     "6173031004": {"t":"Immigration Program Manager","f":"2026-10-24","g":"2026-11-03"},
     "6174190004": {"t":"Early Career, Inside Sales Representative (2027)","f":"2026-10-24"},
-    "6178851004": {"t":"Data Engineer Intern (2027)","f":"2026-10-24"},
+    "6178851004": {"t":"Data Engineer Intern (2027)","f":"2026-10-24","g":"2026-12-08"},
     "6178857004": {"t":"Data Science Intern (2027)","f":"2026-10-24","g":"2026-11-04"},
     "6180005004": {"t":"Product Design Intern (2027)","f":"2026-10-24"},
     "6180053004": {"t":"Early Career, Product Designer (2027)","f":"2026-10-24","g":"2026-11-10"},
@@ -206,6 +206,13 @@
     "6274152004": {"t":"Director, Marketing (London, United Kingdom)","f":"2026-12-04"},
     "6274158004": {"t":"Executive Assistant, Engineering","f":"2026-12-02"},
     "6276865004": {"t":"Product Partner Manager, Emerging & Enterprise","f":"2026-12-04"},
-    "6277088004": {"t":"Director, Creative Brand Expression","f":"2026-12-07"}
+    "6277088004": {"t":"Director, Creative Brand Expression","f":"2026-12-07"},
+    "6278330004": {"t":"Growth Marketing Manager - Figma Weave (New York, United States)","f":"2026-12-08"},
+    "6278354004": {"t":"Manager, Creative Operations","f":"2026-12-08"},
+    "6280278004": {"t":"Customer Activation Manager (Seoul, South Korea)","f":"2026-12-08"},
+    "6280374004": {"t":"Account Executive, Emerging Enterprise","f":"2026-12-08"},
+    "6280479004": {"t":"Account Executive, Mid Market (Seoul, South Korea)","f":"2026-12-08"},
+    "6280481004": {"t":"Account Executive, Strategic (Seoul, South Korea)","f":"2026-12-08"},
+    "6281209004": {"t":"Product Marketing Manager, Expressive Design","f":"2026-12-08"}
   }
 }

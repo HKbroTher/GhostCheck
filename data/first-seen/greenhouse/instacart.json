@@ -42,7 +42,7 @@
     "8115836": {"t":"Insights Lead, Instacart Business","f":"2026-10-24"},
     "8120469": {"t":"Senior Product Manager, Advertiser Experience","f":"2026-10-24","g":"2026-11-11"},
     "8120471": {"t":"Senior Product Manager, Advertiser Experience","f":"2026-10-24","g":"2026-11-11"},
-    "8120705": {"t":"Director IT, Internal Audit","f":"2026-11-05"},
+    "8120705": {"t":"Director IT, Internal Audit","f":"2026-11-05","g":"2026-12-08"},
     "8120707": {"t":"Director IT, Internal Audit","f":"2026-11-05","g":"2026-11-06"},
     "8141481": {"t":"Staff User Researcher - Consumer","f":"2026-10-24","g":"2026-11-02"},
     "8141483": {"t":"Staff User Researcher - Consumer","f":"2026-10-24","g":"2026-11-02"},
@@ -105,7 +105,7 @@
     "8250324": {"t":"Account Manager","f":"2026-10-24"},
     "8250361": {"t":"Commercial Counsel","f":"2026-10-24"},
     "8257641": {"t":"Bilingual CX Specialist (French)","f":"2026-10-24","g":"2026-12-05"},
-    "8263109": {"t":"Senior Manager, Machine Learning Engineering","f":"2026-10-31"},
+    "8263109": {"t":"Senior Manager, Machine Learning Engineering","f":"2026-10-31","g":"2026-12-08"},
     "8263161": {"t":"Sales Executive, Mid Market","f":"2026-10-24","g":"2026-12-02"},
     "8265981": {"t":"Director, AI Solutions Strategy & Planning","f":"2026-10-24"},
     "8265982": {"t":"Director, AI Solutions Strategy & Planning","f":"2026-10-24"},
@@ -155,7 +155,7 @@
     "8374889": {"t":"Senior Customer Success Associate","f":"2026-11-13","g":"2026-12-02"},
     "8379400": {"t":"Senior IT Support Specialist","f":"2026-11-12","g":"2026-11-19"},
     "8379682": {"t":"Senior Software Engineer, Catalog Store","f":"2026-11-12"},
-    "8383331": {"t":"Security Incident Manager","f":"2026-11-13"},
+    "8383331": {"t":"Security Incident Manager","f":"2026-11-13","g":"2026-12-08"},
     "8383333": {"t":"Security Incident Manager","f":"2026-11-13"},
     "8383513": {"t":"Sr Software Engineer II - Ads Manager (Front End)","f":"2026-11-13","g":"2026-12-02"},
     "8384511": {"t":"Measurement Science Manager II","f":"2026-11-13"},
@@ -192,6 +192,10 @@
     "8448088": {"t":"Retail Partner Lead","f":"2026-12-05"},
     "8448090": {"t":"Retail Partner Lead","f":"2026-12-05"},
     "8448620": {"t":"Sr. MarTech Platform Strategist, Integrated Programs","f":"2026-12-05"},
-    "8448622": {"t":"Sr. MarTech Platform Strategist, Integrated Programs","f":"2026-12-05"}
+    "8448622": {"t":"Sr. MarTech Platform Strategist, Integrated Programs","f":"2026-12-05"},
+    "8458413": {"t":"Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team","f":"2026-12-08"},
+    "8458414": {"t":"Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team","f":"2026-12-08"},
+    "8460520": {"t":"Manager, Workforce Planning","f":"2026-12-08"},
+    "8460522": {"t":"Manager, Workforce Planning","f":"2026-12-08"}
   }
 }
