@@ -36,7 +36,7 @@
     "5735493004": {"t":"Solutions Consultant (London, United Kingdom)","f":"2026-10-24","g":"2026-10-31"},
     "5735853004": {"t":"Solutions Consultant (Berlin, Germany)","f":"2026-10-24","g":"2026-11-27"},
     "5753209004": {"t":"Account Executive, Enterprise, Mandarin Speaking (Singapore)","f":"2026-10-24","g":"2026-11-26"},
-    "5783377004": {"t":"Solutions Consultant","f":"2026-10-24","g":"2026-11-05"},
+    "5783377004": {"t":"Solutions Consultant, Enterprise","f":"2026-10-24"},
     "5783812004": {"t":"Account Executive, Enterprise (Berlin, Germany)","f":"2026-10-24"},
     "5790627004": {"t":"Software Engineer - Developer Experience","f":"2026-10-24"},
     "5792631004": {"t":"Strategic Finance","f":"2026-10-24","g":"2026-11-11"},
@@ -209,10 +209,17 @@
     "6277088004": {"t":"Director, Creative Brand Expression","f":"2026-12-07"},
     "6278330004": {"t":"Growth Marketing Manager - Figma Weave (New York, United States)","f":"2026-12-08"},
     "6278354004": {"t":"Manager, Creative Operations","f":"2026-12-08"},
+    "6279008004": {"t":"Director, Sales Operations","f":"2026-12-09"},
+    "6280180004": {"t":"Marketing Engineer, GTM","f":"2026-12-09"},
     "6280278004": {"t":"Customer Activation Manager (Seoul, South Korea)","f":"2026-12-08"},
     "6280374004": {"t":"Account Executive, Emerging Enterprise","f":"2026-12-08"},
     "6280479004": {"t":"Account Executive, Mid Market (Seoul, South Korea)","f":"2026-12-08"},
     "6280481004": {"t":"Account Executive, Strategic (Seoul, South Korea)","f":"2026-12-08"},
-    "6281209004": {"t":"Product Marketing Manager, Expressive Design","f":"2026-12-08"}
+    "6280488004": {"t":"Customer Support Specialist (Bengaluru, India)","f":"2026-12-09"},
+    "6281209004": {"t":"Product Marketing Manager, Expressive Design","f":"2026-12-08"},
+    "6282461004": {"t":"Content Strategist","f":"2026-12-09"},
+    "6282558004": {"t":"Product Manager, Wayfinding","f":"2026-12-09"},
+    "6283245004": {"t":"Director, Product Management - Design Systems","f":"2026-12-09"},
+    "6284146004": {"t":"Solutions Consultant, Strategic","f":"2026-12-09"}
   }
 }

@@ -65,8 +65,8 @@
     "8760360002": {"t":"Ingénieur Logiciel en Tests Automatisés, LUS","f":"2026-10-24","g":"2026-11-06"},
     "8761299002": {"t":"Data Science, Decisions - Airports","f":"2026-10-24","g":"2026-11-10"},
     "8761492002": {"t":"Analytics Lead, Airports","f":"2026-10-24","g":"2026-10-31"},
-    "8767534002": {"t":"Software Engineer Intern, Test Automation (Summer 2027)","f":"2026-10-24"},
-    "8767536002": {"t":"Développeur Logiciels (Stagiaire), Automatisation des tests (l'été 2027)","f":"2026-10-24"},
+    "8767534002": {"t":"Software Engineer Intern, Test Automation (Summer 2027)","f":"2026-10-24","g":"2026-12-09"},
+    "8767536002": {"t":"Développeur Logiciels (Stagiaire), Automatisation des tests (l'été 2027)","f":"2026-10-24","g":"2026-12-09"},
     "8767697002": {"t":"Data Science Intern, Algorithms (Summer 2027 - Toronto)","f":"2026-10-24"},
     "8767710002": {"t":"Software Engineer Intern, Backend (Summer 2027 - Toronto)","f":"2026-10-24"},
     "8767715002": {"t":"Software Engineer Intern, Backend (Summer 2027 - Mexico)","f":"2026-10-24","g":"2026-12-08"},
@@ -271,7 +271,7 @@
     "8966035002": {"t":"Counsel, Corporate M&A","f":"2026-12-02"},
     "8966058002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
     "8966062002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
-    "8966127002": {"t":"Partenaire commercial exécutif","f":"2026-12-03"},
+    "8966127002": {"t":"Partenaire exécutif(ve) d’affaires","f":"2026-12-03"},
     "8967056002": {"t":"Field Trainer, AV Repair Operations","f":"2026-12-04"},
     "8967678002": {"t":"Staff Engineer, Luxury","f":"2026-12-02"},
     "8968566002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-03"},
@@ -284,6 +284,8 @@
     "8971629002": {"t":"Program Manager, AV Operations Launch","f":"2026-12-04"},
     "8971632002": {"t":"Autonomous Vehicle Service Associate","f":"2026-12-04"},
     "8971779002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"},
-    "8971800002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"}
+    "8971800002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"},
+    "8977408002": {"t":"Senior Manager Corporate Communications","f":"2026-12-09"},
+    "8977479002": {"t":"Field Trainer, AV Field Operations","f":"2026-12-09"}
   }
 }

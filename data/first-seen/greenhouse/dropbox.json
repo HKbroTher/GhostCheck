@@ -4,6 +4,7 @@
   "slug": "dropbox",
   "since": "2026-10-24",
   "jobs": {
+    "6330333": {"t":"Senior Backend Product Software Engineer","f":"2026-12-09"},
     "6330377": {"t":"Infrastructure Software Engineer","f":"2026-10-24","g":"2026-11-16"},
     "6333181": {"t":"Senior Infrastructure Software Engineer","f":"2026-11-20"},
     "6449729": {"t":"Full Stack Product Software Engineer","f":"2026-10-30","g":"2026-12-02"},
@@ -117,7 +118,13 @@
     "8430062": {"t":"Senior Product Manager, Web Experience","f":"2026-12-03"},
     "8430063": {"t":"Senior Product Manager, Web Experience","f":"2026-12-03"},
     "8430106": {"t":"Strategic Account Executive, DBX Platform","f":"2026-12-04"},
+    "8430521": {"t":"Strategic Program Manager, GTM Growth","f":"2026-12-09"},
+    "8430522": {"t":"Strategic Program Manager, GTM Growth","f":"2026-12-09"},
     "8431856": {"t":"Compliance Program Manager","f":"2026-12-05"},
-    "8433783": {"t":"Account Executive","f":"2026-12-07"}
+    "8433783": {"t":"Account Executive","f":"2026-12-07"},
+    "8469714": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
+    "8469718": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
+    "8469722": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
+    "8469726": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"}
   }
 }
