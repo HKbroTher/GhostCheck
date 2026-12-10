@@ -40,7 +40,7 @@
     "7979657": {"t":"Senior Underwriting Associate","f":"2026-10-24"},
     "7982640": {"t":"Senior Android Engineer, Government Products","f":"2026-10-30"},
     "7982916": {"t":"Customer Experience Representative, Executive Office","f":"2026-10-24"},
-    "7997218": {"t":"Staff Data Scientist,  ML (Credit Risk)","f":"2026-10-24"},
+    "7997218": {"t":"Staff Data Scientist,  ML (Credit Risk)","f":"2026-10-24","g":"2026-12-10"},
     "7997547": {"t":"Assistant General Counsel, Derivatives","f":"2026-11-13"},
     "8008723": {"t":"Full Stack Software Engineer, Credit Cards & Banking","f":"2026-10-24"},
     "8011599": {"t":"Customer Experience Representative, Active Trader","f":"2026-10-24"},
@@ -200,7 +200,7 @@
     "8319701": {"t":"Senior iOS Engineer, Crypto Trading","f":"2026-10-24"},
     "8324648": {"t":"Senior Payroll Tax Specialist","f":"2026-10-30"},
     "8327450": {"t":"Customer Experience Associate, Money","f":"2026-10-28"},
-    "8329091": {"t":"Senior Software Engineer, Developer Infrastructure -I5","f":"2026-12-02"},
+    "8329091": {"t":"Senior Software Engineer, Developer Infrastructure","f":"2026-12-02"},
     "8329280": {"t":"Customer Experience Associate, Pathway","f":"2026-10-28"},
     "8329677": {"t":"Senior Quality Engineer","f":"2026-10-28"},
     "8331310": {"t":"Product Manager, Regulatory","f":"2026-11-02"},
@@ -291,6 +291,9 @@
     "8458185": {"t":"Software Engineer, AI Security","f":"2026-12-09"},
     "8458813": {"t":"Network Engineer","f":"2026-12-09"},
     "8463606": {"t":"Senior SAP (FPSL) Engineer","f":"2026-12-09"},
-    "8464138": {"t":"Senior Performance Marketing Manager, Paid Social","f":"2026-12-09"}
+    "8464138": {"t":"Senior Performance Marketing Manager, Paid Social","f":"2026-12-09"},
+    "8473446": {"t":"Operations Risk & Controls Specialist","f":"2026-12-10"},
+    "8473628": {"t":"Manager, Global Mobility & Immigration","f":"2026-12-10"},
+    "8474035": {"t":"Director of Engineering, Infrastructure","f":"2026-12-10"}
   }
 }

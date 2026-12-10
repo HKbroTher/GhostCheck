@@ -42,6 +42,8 @@
     "8286535": {"t":"Executive Assistant to the Chief Business Officer","f":"2026-10-24","g":"2026-11-03"},
     "8286536": {"t":"Executive Assistant to the Chief Business Officer","f":"2026-10-24","g":"2026-10-26"},
     "8296377": {"t":"Learning Experience Designer","f":"2026-10-24","g":"2026-10-28"},
+    "8301489": {"t":"Senior Atlassian Cloud Engineer, Confluence & AI Enablement","f":"2026-12-10"},
+    "8301490": {"t":"Senior Atlassian Cloud Engineer, Confluence & AI Enablement","f":"2026-12-10"},
     "8328394": {"t":"Product Support Representative","f":"2026-11-03","g":"2026-11-07"},
     "8328421": {"t":"Senior Infrastructure Software Engineer, Build & Test Toolchains","f":"2026-11-19","g":"2026-11-20"},
     "8328469": {"t":"Legal Operations Associate","f":"2026-11-04","g":"2026-11-25"},
@@ -95,8 +97,8 @@
     "8405839": {"t":"Senior Program Manager, Talent Acquisition Strategy","f":"2026-12-03"},
     "8405840": {"t":"Senior Program Manager, Talent Acquisition Strategy","f":"2026-12-03"},
     "8411560": {"t":"Senior Solutions Engineer","f":"2026-12-03"},
-    "8411603": {"t":"Customer Success Business Operations Manager","f":"2026-12-04"},
-    "8411604": {"t":"Customer Success Business Operations Manager","f":"2026-12-03"},
+    "8411603": {"t":"Customer Success Business Operations Manager","f":"2026-12-04","g":"2026-12-10"},
+    "8411604": {"t":"Customer Success Business Operations Manager","f":"2026-12-03","g":"2026-12-10"},
     "8411607": {"t":"Technical Account Manager","f":"2026-12-04"},
     "8411611": {"t":"Technical Account Manager","f":"2026-12-04"},
     "8411745": {"t":"Senior Field Event Marketing Manager","f":"2026-12-05"},
@@ -122,9 +124,14 @@
     "8430522": {"t":"Strategic Program Manager, GTM Growth","f":"2026-12-09"},
     "8431856": {"t":"Compliance Program Manager","f":"2026-12-05"},
     "8433783": {"t":"Account Executive","f":"2026-12-07"},
+    "8443107": {"t":"Staff Backend Product Software Engineer, Tigris Agent Cloud","f":"2026-12-10"},
+    "8443111": {"t":"Staff Backend Product Software Engineer, Tigris Agent Cloud","f":"2026-12-10"},
     "8469714": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
     "8469718": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
     "8469722": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
-    "8469726": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"}
+    "8469726": {"t":"Staff Infrastructure Software Engineer, Tigris Agent Cloud","f":"2026-12-09"},
+    "8469729": {"t":"Principal Product Manager, Tigris Agent Cloud","f":"2026-12-10"},
+    "8469734": {"t":"Principal Product Manager, Tigris Agent Cloud","f":"2026-12-10"},
+    "8471857": {"t":"Global Collections Analyst Intern","f":"2026-12-10"}
   }
 }

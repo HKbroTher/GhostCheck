@@ -259,7 +259,7 @@
     "8952130002": {"t":"Training Lead, AV Field Operations","f":"2026-11-26"},
     "8952244002": {"t":"People Business Partner","f":"2026-11-20"},
     "8952328002": {"t":"Account Manager, Lyft Ads","f":"2026-11-21"},
-    "8957556002": {"t":"Director, Data Science, EU","f":"2026-11-21"},
+    "8957556002": {"t":"Director, Data Science, EU","f":"2026-11-21","g":"2026-12-10"},
     "8957597002": {"t":"Senior Director, Infrastructure Engineering","f":"2026-11-21"},
     "8957800002": {"t":"Senior Director, Infrastructure Engineering","f":"2026-12-02"},
     "8965928002": {"t":"Counsel, Corporate M&A","f":"2026-12-02"},
@@ -284,8 +284,13 @@
     "8971629002": {"t":"Program Manager, AV Operations Launch","f":"2026-12-04"},
     "8971632002": {"t":"Autonomous Vehicle Service Associate","f":"2026-12-04"},
     "8971779002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"},
+    "8971781002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-10"},
     "8971800002": {"t":"Senior Product Manager, Customer Care Platform & Data","f":"2026-12-05"},
     "8977408002": {"t":"Senior Manager Corporate Communications","f":"2026-12-09"},
-    "8977479002": {"t":"Field Trainer, AV Field Operations","f":"2026-12-09"}
+    "8977410002": {"t":"Enterprise Account Manager","f":"2026-12-10"},
+    "8977479002": {"t":"Field Trainer, AV Field Operations","f":"2026-12-09"},
+    "8977512002": {"t":"Enterprise Account Manager","f":"2026-12-10"},
+    "8979058002": {"t":"Group Product Manager, Loyalty & Memberships","f":"2026-12-10"},
+    "8979067002": {"t":"Senior Software Engineer, Rider","f":"2026-12-10"}
   }
 }

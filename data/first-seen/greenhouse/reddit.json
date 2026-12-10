@@ -106,7 +106,7 @@
     "8171546": {"t":"Senior Client Account Executive (B2C Services)","f":"2026-10-24"},
     "8172457": {"t":"Software Engineer, Consumer Engineering","f":"2026-10-24"},
     "8175131": {"t":"Staff Software Engineer - Site Defense","f":"2026-10-24"},
-    "8175520": {"t":"Senior Frontend Engineer, Ads Creative","f":"2026-10-24"},
+    "8175520": {"t":"Senior Frontend Engineer, Ads Creative","f":"2026-10-24","g":"2026-12-10"},
     "8178085": {"t":"Staff Machine Learning Engineer, Retrieval","f":"2026-10-24"},
     "8180636": {"t":"Staff Software Engineer, Developer Ecosystem","f":"2026-10-24","g":"2026-11-20"},
     "8186566": {"t":"Global Indirect Tax Manager","f":"2026-10-24","g":"2026-11-25"},
@@ -242,6 +242,7 @@
     "8433650": {"t":"Senior Software Engineer","f":"2026-12-03","g":"2026-12-09"},
     "8433778": {"t":"Machine Learning Engineer","f":"2026-12-03","g":"2026-12-09"},
     "8433854": {"t":"Engineering Manager","f":"2026-12-03","g":"2026-12-09"},
+    "8434353": {"t":"Lead GTM Enablement Program Manager","f":"2026-12-10"},
     "8434657": {"t":"Lead Partner Success Program Manager, EMEA","f":"2026-12-08"},
     "8439166": {"t":"Senior Privacy Engineer, Compliance Engineering","f":"2026-12-04"},
     "8440092": {"t":"Senior Staff Engineer, Ads Formats, Catalogs and Safety","f":"2026-12-03"},
@@ -267,6 +268,8 @@
     "8460600": {"t":"Sr. Machine Learning Engineer","f":"2026-12-09"},
     "8460614": {"t":"Manager, Mid-Market Sales","f":"2026-12-09"},
     "8460679": {"t":"Software Engineer","f":"2026-12-09"},
-    "8465335": {"t":"Senior Marketing Science Partner","f":"2026-12-09"}
+    "8465326": {"t":"Senior Marketing Science Partner","f":"2026-12-10"},
+    "8465335": {"t":"Senior Marketing Science Partner","f":"2026-12-09"},
+    "8473292": {"t":"Associate General Counsel, Tech Transactions","f":"2026-12-10"}
   }
 }
