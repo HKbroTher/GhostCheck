@@ -49,7 +49,7 @@
     "8706916002": {"t":"Fleet Operations Associate (Day Shift)","f":"2026-10-24","g":"2026-10-31"},
     "8706924002": {"t":"Fleet Operations Associate (Swing Shift)","f":"2026-10-24","g":"2026-10-31"},
     "8706936002": {"t":"Fleet Operations Associate (Overnight Shift)","f":"2026-10-24","g":"2026-10-31"},
-    "8716218002": {"t":"Senior Software Engineer, Recommendations","f":"2026-10-24"},
+    "8716218002": {"t":"Senior Software Engineer, Recommendations","f":"2026-10-24","g":"2026-12-11"},
     "8733597002": {"t":"Data Scientist - Algorithms, Mapping","f":"2026-10-24"},
     "8733655002": {"t":"Associate Operations Manager","f":"2026-10-24"},
     "8734166002": {"t":"Workforce Management (WFM) Forecasting Analyst","f":"2026-10-24"},
@@ -125,7 +125,7 @@
     "8834157002": {"t":"VP, People","f":"2026-10-24","g":"2026-12-02"},
     "8838923002": {"t":"Sr. Manager, GTM Strategy & Sales Packaging","f":"2026-10-24","g":"2026-11-09"},
     "8839156002": {"t":"AV Program Manager","f":"2026-10-24","g":"2026-11-13"},
-    "8840187002": {"t":"Repair Operations Lead","f":"2026-10-24"},
+    "8840187002": {"t":"Repair Operations Lead","f":"2026-10-24","g":"2026-12-11"},
     "8843341002": {"t":"Applied Scientist Intern, PhD (Summer 2027)","f":"2026-10-24"},
     "8843527002": {"t":"Senior Account Executive","f":"2026-10-24","g":"2026-11-20"},
     "8852959002": {"t":"Salesforce Architect","f":"2026-10-24"},
@@ -158,7 +158,7 @@
     "8883515002": {"t":"Software Engineer, Supply Platform","f":"2026-10-24","g":"2026-11-06"},
     "8885206002": {"t":"Accountant","f":"2026-10-24","g":"2026-11-12"},
     "8888403002": {"t":"ML Software Engineer, Routing","f":"2026-10-24","g":"2026-11-20"},
-    "8888739002": {"t":"Public Policy Manager, State & Local (CA)","f":"2026-10-24"},
+    "8888739002": {"t":"Public Policy Manager, State & Local (CA)","f":"2026-10-24","g":"2026-12-11"},
     "8888964002": {"t":"Producer, Manifold","f":"2026-10-24","g":"2026-10-27"},
     "8888978002": {"t":"Associate Producer, Manifold","f":"2026-10-24","g":"2026-10-27"},
     "8889185002": {"t":"Senior Product Manager, Trust & Safety","f":"2026-10-24","g":"2026-11-19"},
@@ -291,6 +291,10 @@
     "8977479002": {"t":"Field Trainer, AV Field Operations","f":"2026-12-09"},
     "8977512002": {"t":"Enterprise Account Manager","f":"2026-12-10"},
     "8979058002": {"t":"Group Product Manager, Loyalty & Memberships","f":"2026-12-10"},
-    "8979067002": {"t":"Senior Software Engineer, Rider","f":"2026-12-10"}
+    "8979067002": {"t":"Senior Software Engineer, Rider","f":"2026-12-10"},
+    "8979257002": {"t":"Data Engineer, Safety & Customer Care","f":"2026-12-11"},
+    "8982327002": {"t":"Data Scientist, Causal Inference - Offerings","f":"2026-12-11"},
+    "8982329002": {"t":"Analytics Lead, Rider","f":"2026-12-11"},
+    "8982342002": {"t":"Senior Software Engineer, iOS","f":"2026-12-11"}
   }
 }

@@ -5,8 +5,8 @@
   "since": "2026-10-24",
   "jobs": {
     "8393272002": {"t":"Senior iOS Engineer","f":"2026-10-24"},
-    "8442932002": {"t":"Senior Creative Director, Marketing","f":"2026-10-24"},
-    "8442934002": {"t":"Senior Creative Director, Marketing","f":"2026-10-24"},
+    "8442932002": {"t":"Senior Creative Director, Marketing","f":"2026-10-24","g":"2026-12-11"},
+    "8442934002": {"t":"Senior Creative Director, Marketing","f":"2026-10-24","g":"2026-12-11"},
     "8474673002": {"t":"Staff Product Manager, Monetization","f":"2026-10-24","g":"2026-12-03"},
     "8489189002": {"t":"Senior Product Designer","f":"2026-10-24"},
     "8530395002": {"t":"Senior Product Manager, DET","f":"2026-10-24","g":"2026-11-14"},
@@ -93,6 +93,7 @@
     "8974248002": {"t":"Creative Technology, Thrive Intern","f":"2026-12-08"},
     "8974266002": {"t":"Technical Animator, Thrive Intern","f":"2026-12-08"},
     "8979122002": {"t":"Director of Product Design","f":"2026-12-09"},
-    "8981476002": {"t":"Senior Staff Product Manager, Kids","f":"2026-12-10"}
+    "8981476002": {"t":"Senior Staff Product Manager, Kids","f":"2026-12-10"},
+    "8982141002": {"t":"Senior Engineering Manager, Growth","f":"2026-12-11"}
   }
 }

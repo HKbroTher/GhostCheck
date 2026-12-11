@@ -142,6 +142,7 @@
     "8318046": {"t":"People Partner","f":"2026-10-24","g":"2026-12-08"},
     "8318674": {"t":"Staff Software Engineer, ASM","f":"2026-11-17"},
     "8318702": {"t":"Product Manager","f":"2026-11-19"},
+    "8318733": {"t":"Product Design Manager, Client Management","f":"2026-12-11"},
     "8318739": {"t":"Product Manager","f":"2026-11-16"},
     "8319678": {"t":"Senior Software Engineer, AI","f":"2026-10-24","g":"2026-11-27"},
     "8324814": {"t":"Head of Web Strategy and Services","f":"2026-10-27","g":"2026-11-20"},
@@ -192,11 +193,13 @@
     "8444096": {"t":"Inside Sales Representative","f":"2026-12-10"},
     "8446949": {"t":"Senior People Partner – EMEA, APAC & Japan","f":"2026-12-05"},
     "8447897": {"t":"Head of Global Campaigns","f":"2026-12-05"},
+    "8457466": {"t":"Talent Acquisition Partner","f":"2026-12-11"},
     "8458875": {"t":"Corporate Account Executive","f":"2026-12-09"},
     "8470379": {"t":"Evangelist","f":"2026-12-09"},
     "8470433": {"t":"Content Marketing Lead","f":"2026-12-09"},
     "8470512": {"t":"Corporate Sales Manager - DACH","f":"2026-12-10"},
     "8471258": {"t":"Senior Software Engineer, Performance & Scalability","f":"2026-12-10"},
-    "8471902": {"t":"Head of Global Business Recruiting","f":"2026-12-10"}
+    "8471902": {"t":"Head of Global Business Recruiting","f":"2026-12-10"},
+    "8476130": {"t":"Senior Software Engineer, Search Infrastructure","f":"2026-12-11"}
   }
 }
