@@ -832,7 +832,7 @@
     "5473362008": {"t":"Partner Marketing Lead, APAC","f":"2026-11-14"},
     "5473862008": {"t":"Recruiter, GTM  - Seoul","f":"2026-11-06"},
     "5473999008": {"t":"Partner Marketing Manager, Cloud Partners EMEA","f":"2026-11-17"},
-    "5474013008": {"t":"Sales Director","f":"2026-11-19"},
+    "5474013008": {"t":"Manager, Account Executive","f":"2026-11-19"},
     "5474544008": {"t":"Political Economist, Rule of Law","f":"2026-11-07","g":"2026-11-18"},
     "5474559008": {"t":"Legal Specialist, Law Enforcement","f":"2026-11-07","g":"2026-12-08"},
     "5474624008": {"t":"Accounts Receivable Lead, EMEA","f":"2026-12-11"},
@@ -1043,6 +1043,8 @@
     "5506389008": {"t":"UK & Nordics Communications Lead","f":"2026-12-10"},
     "5506393008": {"t":"EMEA Communications Associate","f":"2026-12-10"},
     "5506813008": {"t":"Chip Physical Design Engineer","f":"2026-12-09"},
+    "5506847008": {"t":"Policy Design Lead, Health","f":"2026-12-12"},
+    "5506867008": {"t":"Safeguards Enforcement Analyst, Geo Operations","f":"2026-12-12"},
     "5506885008": {"t":"International Policy Lead, Technical Government Partnerships","f":"2026-12-09"},
     "5506988008": {"t":"Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)","f":"2026-12-10"},
     "5506994008": {"t":"Chip Design Verification Engineer","f":"2026-12-10"},
@@ -1065,6 +1067,7 @@
     "5508491008": {"t":"Data Center Electrical Engineer","f":"2026-12-11"},
     "5508496008": {"t":"Data Center Mechanical Engineer","f":"2026-12-11"},
     "5508560008": {"t":"Staff+ Software Engineer, Multi-Agent Systems","f":"2026-12-11"},
-    "5508615008": {"t":"Enterprise Account Executive, Cybersecurity","f":"2026-12-11"}
+    "5508615008": {"t":"Enterprise Account Executive, Cybersecurity","f":"2026-12-11"},
+    "5508906008": {"t":"EHS Lead: LifeScience R&D Labs","f":"2026-12-12"}
   }
 }

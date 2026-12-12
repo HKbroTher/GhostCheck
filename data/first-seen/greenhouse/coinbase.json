@@ -159,7 +159,7 @@
     "8192485": {"t":"Senior Performance Marketing Manager, Global Paid Social & Mobile UA","f":"2026-10-24","g":"2026-11-18"},
     "8193862": {"t":"Senior Software Engineer (Institutional, Client Lifecycle)","f":"2026-10-24","g":"2026-12-02"},
     "8198059": {"t":"Operational Excellence Senior Program Lead","f":"2026-10-24","g":"2026-11-11"},
-    "8198065": {"t":"Senior Strategic Program Lead","f":"2026-10-24"},
+    "8198065": {"t":"Senior Technical Program Manager, Base & Wallet","f":"2026-10-24"},
     "8204243": {"t":"Staff Software Engineer (Platform - Financial Engineering)","f":"2026-10-24"},
     "8204571": {"t":"Product Manager II, Growth - Notifications","f":"2026-10-24","g":"2026-12-07"},
     "8206668": {"t":"Senior Data Scientist, Product","f":"2026-10-24"},
@@ -368,7 +368,7 @@
     "8406680": {"t":"Senior SEC Reporting Accountant","f":"2026-11-21"},
     "8407169": {"t":"Senior Product Designer, Prediction Markets","f":"2026-11-29"},
     "8411576": {"t":"Brand Partnership Associate - esports, Gaming & Internet Culture","f":"2026-11-25"},
-    "8412539": {"t":"Executive Assistant","f":"2026-11-24"},
+    "8412539": {"t":"Executive Assistant","f":"2026-11-24","g":"2026-12-12"},
     "8414791": {"t":"Senior Software Engineer (Institutional, Financing)","f":"2026-12-09"},
     "8414888": {"t":"EDD Compliance Analyst III","f":"2026-11-26","g":"2026-12-04"},
     "8414893": {"t":"EDD Compliance Analyst III","f":"2026-11-26","g":"2026-12-07"},
@@ -423,6 +423,8 @@
     "8464961": {"t":"Security Engineer, Infrastructure","f":"2026-12-11"},
     "8470451": {"t":"Sales Enablement Manager","f":"2026-12-10"},
     "8474238": {"t":"Network Engineer","f":"2026-12-10","g":"2026-12-11"},
-    "8477722": {"t":"Specialist, Custody Product Operations","f":"2026-12-11"}
+    "8477646": {"t":"Senior Technical Program Manager, Onboarding, Growth & Yield","f":"2026-12-12"},
+    "8477722": {"t":"Specialist, Custody Product Operations","f":"2026-12-11"},
+    "8480111": {"t":"Senior Technical Program Manager, CDP & Coinbase for Agents","f":"2026-12-12"}
   }
 }
