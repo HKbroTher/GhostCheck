@@ -42,6 +42,7 @@
     "7c26780b-7923-42d5-8111-9825ff996966": {"t":"Software Engineer, Security, Product","f":"2026-10-24"},
     "7c027757-24d8-49f4-90c1-ca3696d244a5": {"t":"Senior Analyst, Economic Research and Special Projects","f":"2026-10-24","g":"2026-12-05"},
     "7cd46077-05fe-4cd7-816f-5528638342f1": {"t":"Software Engineer, Frontend, Growth","f":"2026-10-24"},
+    "7ddb6d79-41e5-42f7-8e07-c4efe69d4be0": {"t":"Senior Revenue Accountant","f":"2026-12-15"},
     "7e531974-caac-46a2-804e-c6c3140bfda4": {"t":"Associate, Deal Operations","f":"2026-10-24"},
     "7fcef38b-5e90-4d71-9e59-d26d29de027f": {"t":"Senior Partner Consultant, Systems Integrators","f":"2026-10-24","g":"2026-11-07"},
     "7fd0e6c9-202b-44ad-9742-4284b69b88a1": {"t":"Technical Consultant | Enterprise","f":"2026-10-24"},
@@ -55,6 +56,7 @@
     "8f1aa562-5599-491b-b94c-128511ac40b2": {"t":"Manager, Account Manager, Commercial","f":"2026-10-29"},
     "8f3c27f0-50fb-47ba-a3dd-597428380843": {"t":"Account Executive | Enterprise","f":"2026-10-24"},
     "8fa367de-71ba-409e-befd-175a163acb1b": {"t":"Software Engineer, Backend, Identity","f":"2026-10-24"},
+    "8fda0ec7-e19f-4407-94b8-e1d2cfabdff1": {"t":"Software Engineer, Backend, Billing","f":"2026-12-15"},
     "09a9381c-677b-40a5-9ff1-027bd4302c13": {"t":"Customer Activation Manager | Enterprise","f":"2026-10-24"},
     "9bdecd09-5a15-47d1-83bc-21cf86a54d02": {"t":"Senior Channel Partner Manager | Private Equity","f":"2026-10-27"},
     "009dc18b-26a3-4fac-a773-c60d742cf840": {"t":"Software Engineer, International","f":"2026-10-24","g":"2026-11-07"},
@@ -163,7 +165,7 @@
     "a11f7720-f3a8-4e86-9cc6-562bb11420b2": {"t":"HRIS Analyst (Workday)","f":"2026-10-24"},
     "a13ae586-f4cb-4385-8822-c42b9b54ed74": {"t":"Software Engineering Intern, Frontend","f":"2026-10-24"},
     "a28ae194-7b53-40b6-be8d-bd2c63859465": {"t":"Solutions Consultant, Stack","f":"2026-12-09"},
-    "a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb": {"t":"Product Manager | Bill Pay","f":"2026-11-13"},
+    "a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb": {"t":"Product Manager | Bill Pay","f":"2026-11-13","g":"2026-12-15"},
     "a85afad0-8051-4333-ae89-0f82321dea87": {"t":"Associate GTM Recruiter","f":"2026-10-24","g":"2026-11-04"},
     "a808d519-404a-4aee-9189-2b1ad62d0330": {"t":"Account Executive | SLED","f":"2026-10-24"},
     "a8451979-2691-440e-851b-49a3b807729b": {"t":"Senior Brand Designer, Growth","f":"2026-10-24","g":"2026-11-16"},
@@ -256,6 +258,7 @@
     "fc753f8d-7f2f-4b12-9db2-a5694ce4e74c": {"t":"Compliance Innovation Senior Strategist","f":"2026-10-24","g":"2026-12-02"},
     "fc971889-db1d-4a20-a25e-f282f9296936": {"t":"University Grad | Customer Experience Associate","f":"2026-10-24"},
     "fcf118cc-521a-4a62-9d13-945e5b6e3cb8": {"t":"Software Engineering Intern, Android","f":"2026-10-24"},
+    "fd7189e2-dd3d-49af-a98a-7869a91f0bb1": {"t":"Software Engineer, Tech Lead Manager, Card Platform","f":"2026-12-15"},
     "fddcfe54-6fd2-4091-bf9c-346f35606cc9": {"t":"Director, Strategic Finance","f":"2026-10-24","g":"2026-11-03"},
     "fe280d10-4258-420a-b0bb-0dc9021bd803": {"t":"Senior Manager, Customer Experience Strategy & Operations","f":"2026-11-04"}
   }

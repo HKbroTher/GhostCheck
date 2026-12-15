@@ -6,7 +6,7 @@
   "jobs": {
     "0a838e66-1ab0-4fc4-b4d3-4671c0352278": {"t":"Software Engineer, New Grad - Defense","f":"2026-10-24"},
     "00c2c97b-8514-4617-9883-e53e486b6dcd": {"t":"Forward Deployed Enablement Engineer - Customer Success","f":"2026-10-24"},
-    "0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0": {"t":"American Tech Fellowship","f":"2026-10-24"},
+    "0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0": {"t":"American Tech Fellowship","f":"2026-10-24","g":"2026-12-15"},
     "0f7d1e01-1f74-4786-944d-910208d390fa": {"t":"Software Engineer, New Grad - Query Engines","f":"2026-10-24"},
     "0fccbe95-2520-4df3-8600-7897656c06a2": {"t":"Forward Deployed Infrastructure Engineer - US Government","f":"2026-10-24"},
     "1a84bb07-812d-487c-a3b7-8a78b8c8b083": {"t":"U.S. Indirect Tax Manager","f":"2026-10-24","g":"2026-11-06"},
@@ -346,6 +346,7 @@
     "ee898794-f9cc-45f1-8a40-9a49e7db62bd": {"t":"Senior Revenue Accountant","f":"2026-10-24"},
     "ef824a5d-0932-4f96-9347-2e66cd5a7b83": {"t":"Talent Strategist","f":"2026-10-24"},
     "ef725594-42dd-4f0d-ba8e-df8179dbc6cb": {"t":"Information Security Engineer, Internship","f":"2026-10-24"},
+    "f5fd9dca-06c0-4268-ad40-82a02947e78c": {"t":"Sales Finance Strategist","f":"2026-12-15"},
     "f7dbfdf1-0bb1-4c11-ac15-6a139cee3410": {"t":"Software Engineer - Defense Applications","f":"2026-10-24"},
     "f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7": {"t":"Software Engineer, Internship - Defense Tech","f":"2026-10-24"},
     "f70cdff7-c62f-4b73-a136-909e5e3d1891": {"t":"Backend Software Engineer - Infrastructure","f":"2026-10-24"},
