@@ -24,7 +24,7 @@
     "8691572002": {"t":"Staff Data Engineer","f":"2026-10-27"},
     "8697883002": {"t":"Senior Software Engineer, Ads","f":"2026-10-24","g":"2026-11-04"},
     "8700605002": {"t":"Staff Software Engineer, Experimentation Platform","f":"2026-10-24","g":"2026-10-27"},
-    "8703614002": {"t":"QA/DevOps Engineer","f":"2026-10-24"},
+    "8703614002": {"t":"QA/DevOps Engineer","f":"2026-10-24","g":"2026-12-16"},
     "8722538002": {"t":"Engineering Manager, Machine Learning (Safety)","f":"2026-10-24","g":"2026-11-17"},
     "8731320002": {"t":"Senior Software Engineer, Consumer Revenue","f":"2026-11-13","g":"2026-12-10"},
     "8731898002": {"t":"Senior Product Designer, Consumer Revenue","f":"2026-10-24"},
@@ -58,7 +58,7 @@
     "8904389002": {"t":"Public Affairs Advisor","f":"2026-10-24","g":"2026-12-09"},
     "8907804002": {"t":"Senior Manager, Global Indirect Tax","f":"2026-11-04"},
     "8910013002": {"t":"Senior Machine Learning Engineer (Growth)","f":"2026-11-05"},
-    "8911662002": {"t":"Workplace Ops Program Manager - Lisbon","f":"2026-12-02"},
+    "8911662002": {"t":"Workplace Ops Program Manager - Lisbon","f":"2026-12-02","g":"2026-12-16"},
     "8917177002": {"t":"Associate Commercial Counsel","f":"2026-11-04"},
     "8927168002": {"t":"Account Executive, Mobile Gaming & Apps","f":"2026-11-14"},
     "8933480002": {"t":"Senior Staff Brand Designer","f":"2026-11-07"},
@@ -74,6 +74,7 @@
     "8966200002": {"t":"Director, Global Legal Response Operations","f":"2026-12-03"},
     "8970856002": {"t":"Senior Litigation Counsel","f":"2026-12-05"},
     "8974495002": {"t":"Senior Manager, Critical Harms Programs","f":"2026-12-11"},
-    "8979792002": {"t":"APAC Law Enforcement Outreach Manager","f":"2026-12-11","g":"2026-12-15"}
+    "8979792002": {"t":"APAC Law Enforcement Outreach Manager","f":"2026-12-11","g":"2026-12-15"},
+    "8987422002": {"t":"QA Automation Engineer, Oracle ERP","f":"2026-12-16"}
   }
 }

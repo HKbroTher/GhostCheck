@@ -131,6 +131,7 @@
     "8304535": {"t":"Senior Implementation Manager","f":"2026-10-27"},
     "8304591": {"t":"Senior Implementation Manager","f":"2026-10-27"},
     "8304597": {"t":"Customer Enablement Manager","f":"2026-10-29"},
+    "8304617": {"t":"Designated Support Engineer NAMER","f":"2026-12-16"},
     "8305286": {"t":"Administrative Business Partner","f":"2026-11-04","g":"2026-12-10"},
     "8311197": {"t":"Senior Implementation Manager","f":"2026-10-27","g":"2026-12-10"},
     "8311518": {"t":"Customer Enablement Manager","f":"2026-11-07","g":"2026-11-16"},
@@ -185,6 +186,7 @@
     "8414935": {"t":"Nonprofit Account Executive","f":"2026-12-04"},
     "8415618": {"t":"Senior Product Designer, Platform (Integrations & Permissions)","f":"2026-11-30"},
     "8418131": {"t":"Manager, Technical Services & Support","f":"2026-12-04"},
+    "8418172": {"t":"Part Time Workplace Coordinator - Vancouver","f":"2026-12-16"},
     "8418174": {"t":"Enterprise Account Executive","f":"2026-12-05"},
     "8431829": {"t":"Enterprise Account Executive","f":"2026-12-15"},
     "8439638": {"t":"Emerging Enterprise Account Executive, SLED","f":"2026-12-05"},
@@ -198,12 +200,14 @@
     "8447897": {"t":"Head of Global Campaigns","f":"2026-12-05"},
     "8457466": {"t":"Talent Acquisition Partner","f":"2026-12-11"},
     "8458875": {"t":"Corporate Account Executive","f":"2026-12-09"},
+    "8465352": {"t":"Internal Audit Manager","f":"2026-12-16"},
     "8470379": {"t":"Evangelist","f":"2026-12-09"},
     "8470433": {"t":"Content Marketing Lead","f":"2026-12-09"},
     "8470512": {"t":"Corporate Sales Manager - DACH","f":"2026-12-10"},
     "8471258": {"t":"Senior Software Engineer, Performance & Scalability","f":"2026-12-10"},
     "8471902": {"t":"Head of Global Business Recruiting","f":"2026-12-10","g":"2026-12-15"},
     "8476130": {"t":"Senior Software Engineer, Search Infrastructure","f":"2026-12-11"},
-    "8486270": {"t":"Senior Software Engineer, AI Teammates Platform","f":"2026-12-15"}
+    "8486270": {"t":"Senior Software Engineer, AI Teammates Platform","f":"2026-12-15"},
+    "8486848": {"t":"Pricing Strategy Director","f":"2026-12-16"}
   }
 }

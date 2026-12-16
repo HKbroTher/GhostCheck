@@ -1,194 +1,194 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "boards": {
     "data/first-seen/ashby/linear.json": {
       "ats": "ashby",
       "slug": "linear",
-      "open": 31,
+      "open": 32,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/ashby/notion.json": {
       "ats": "ashby",
       "slug": "notion",
-      "open": 171,
+      "open": 169,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/ashby/openai.json": {
       "ats": "ashby",
       "slug": "openai",
-      "open": 903,
+      "open": 902,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/ashby/ramp.json": {
       "ats": "ashby",
       "slug": "ramp",
-      "open": 187,
+      "open": 185,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/ashby/supabase.json": {
       "ats": "ashby",
       "slug": "supabase",
-      "open": 81,
+      "open": 82,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/airbnb.json": {
       "ats": "greenhouse",
       "slug": "airbnb",
-      "open": 176,
+      "open": 172,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/airtable.json": {
       "ats": "greenhouse",
       "slug": "airtable",
       "open": 11,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/anthropic.json": {
       "ats": "greenhouse",
       "slug": "anthropic",
-      "open": 717,
+      "open": 721,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/asana.json": {
       "ats": "greenhouse",
       "slug": "asana",
-      "open": 116,
+      "open": 120,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/cloudflare.json": {
       "ats": "greenhouse",
       "slug": "cloudflare",
-      "open": 556,
+      "open": 554,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/coinbase.json": {
       "ats": "greenhouse",
       "slug": "coinbase",
-      "open": 229,
+      "open": 226,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/databricks.json": {
       "ats": "greenhouse",
       "slug": "databricks",
-      "open": 791,
+      "open": 788,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/discord.json": {
       "ats": "greenhouse",
       "slug": "discord",
-      "open": 27,
+      "open": 26,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/dropbox.json": {
       "ats": "greenhouse",
       "slug": "dropbox",
-      "open": 80,
+      "open": 81,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/duolingo.json": {
       "ats": "greenhouse",
       "slug": "duolingo",
-      "open": 61,
+      "open": 60,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/figma.json": {
       "ats": "greenhouse",
       "slug": "figma",
-      "open": 151,
+      "open": 153,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/gitlab.json": {
       "ats": "greenhouse",
       "slug": "gitlab",
-      "open": 228,
+      "open": 236,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/instacart.json": {
       "ats": "greenhouse",
       "slug": "instacart",
-      "open": 103,
+      "open": 107,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/lyft.json": {
       "ats": "greenhouse",
       "slug": "lyft",
-      "open": 148,
+      "open": 147,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/pinterest.json": {
       "ats": "greenhouse",
       "slug": "pinterest",
-      "open": 137,
+      "open": 138,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/reddit.json": {
       "ats": "greenhouse",
       "slug": "reddit",
-      "open": 179,
+      "open": 183,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/robinhood.json": {
       "ats": "greenhouse",
       "slug": "robinhood",
       "open": 186,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/stripe.json": {
       "ats": "greenhouse",
       "slug": "stripe",
-      "open": 734,
+      "open": 735,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/greenhouse/vercel.json": {
       "ats": "greenhouse",
       "slug": "vercel",
       "open": 76,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/lever/palantir.json": {
       "ats": "lever",
       "slug": "palantir",
-      "open": 309,
+      "open": 311,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/lever/spotify.json": {
       "ats": "lever",
       "slug": "spotify",
       "open": 0,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     },
     "data/first-seen/workable/sakana-ai.json": {
       "ats": "workable",
       "slug": "sakana-ai",
-      "open": 29,
+      "open": 28,
       "since": "2026-10-24",
-      "checked": "2026-12-15"
+      "checked": "2026-12-16"
     }
   }
 }
