@@ -4,7 +4,7 @@
   "slug": "airtable",
   "since": "2026-10-24",
   "jobs": {
-    "7909563002": {"t":"Account Executive, Corporate","f":"2026-11-18"},
+    "7909563002": {"t":"Account Executive, Corporate","f":"2026-11-18","g":"2026-12-16"},
     "8368711002": {"t":"Sales Manager, Strategic Accounts","f":"2026-10-24"},
     "8403107002": {"t":"Account Executive, Corporate","f":"2026-10-24"},
     "8403127002": {"t":"Account Executive, Strategic","f":"2026-10-24"},
@@ -17,6 +17,7 @@
     "8936208002": {"t":"Customer Success Manager","f":"2026-11-11"},
     "8937075002": {"t":"Customer Success Manager (London)","f":"2026-11-11"},
     "8938456002": {"t":"Senior Solutions Consultant","f":"2026-11-12"},
-    "8970447002": {"t":"Junior Sales and Account Manager","f":"2026-12-04"}
+    "8970447002": {"t":"Junior Sales and Account Manager","f":"2026-12-04"},
+    "8981359002": {"t":"Deal Desk Senior Manager","f":"2026-12-16"}
   }
 }
