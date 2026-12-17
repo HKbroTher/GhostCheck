@@ -250,6 +250,7 @@
     "8311341": {"t":"Product Manager II, Wallets and DeFi","f":"2026-10-27"},
     "8312623": {"t":"Regional Security Manager, APAC","f":"2026-10-27","g":"2026-12-04"},
     "8314298": {"t":"Senior Staff, Compliance Technology","f":"2026-10-24"},
+    "8314303": {"t":"Staff Software Engineer, Native Mobile (iOS/Android)","f":"2026-12-17"},
     "8318555": {"t":"Staff Design Researcher","f":"2026-10-24"},
     "8318557": {"t":"Product Manager II, FP&A","f":"2026-10-29"},
     "8318599": {"t":"Offensive Security Engineer, AI","f":"2026-10-24","g":"2026-11-17"},
@@ -397,7 +398,7 @@
     "8434551": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-09"},
     "8434558": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-11"},
     "8434561": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-09"},
-    "8434564": {"t":"Complaints Analyst III","f":"2026-12-02"},
+    "8434564": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-17"},
     "8434567": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-10"},
     "8434570": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-10"},
     "8434599": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-07"},
@@ -408,7 +409,7 @@
     "8439396": {"t":"Complaints Analyst III","f":"2026-12-04","g":"2026-12-16"},
     "8439428": {"t":"Complaints Analyst III","f":"2026-12-04","g":"2026-12-11"},
     "8439450": {"t":"Complaints Analyst III","f":"2026-12-04","g":"2026-12-09"},
-    "8439452": {"t":"Complaints Analyst III","f":"2026-12-04"},
+    "8439452": {"t":"Complaints Analyst III","f":"2026-12-04","g":"2026-12-17"},
     "8439583": {"t":"Staff Product Designer, Equities & Options","f":"2026-12-04"},
     "8443257": {"t":"Senior Software Engineer","f":"2026-12-07"},
     "8443733": {"t":"Software Engineer","f":"2026-12-05"},
@@ -431,6 +432,7 @@
     "8475722": {"t":"Senior Software Engineer, Consumer - Onboarding","f":"2026-12-16"},
     "8477646": {"t":"Senior Technical Program Manager, Onboarding, Growth & Yield","f":"2026-12-12"},
     "8477722": {"t":"Specialist, Custody Product Operations","f":"2026-12-11"},
-    "8480111": {"t":"Senior Technical Program Manager, CDP & Coinbase for Agents","f":"2026-12-12"}
+    "8480111": {"t":"Senior Technical Program Manager, CDP & Coinbase for Agents","f":"2026-12-12"},
+    "8497265": {"t":"Staff Technical Program Manager","f":"2026-12-17"}
   }
 }

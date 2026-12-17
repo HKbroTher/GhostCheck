@@ -68,7 +68,7 @@
     "8767534002": {"t":"Software Engineer Intern, Test Automation (Summer 2027)","f":"2026-10-24","g":"2026-12-09"},
     "8767536002": {"t":"Développeur Logiciels (Stagiaire), Automatisation des tests (l'été 2027)","f":"2026-10-24","g":"2026-12-09"},
     "8767697002": {"t":"Data Science Intern, Algorithms (Summer 2027 - Toronto)","f":"2026-10-24"},
-    "8767710002": {"t":"Software Engineer Intern, Backend (Summer 2027 - Toronto)","f":"2026-10-24"},
+    "8767710002": {"t":"Software Engineer Intern, Backend (Summer 2027 - Toronto)","f":"2026-10-24","g":"2026-12-17"},
     "8767715002": {"t":"Software Engineer Intern, Backend (Summer 2027 - Mexico)","f":"2026-10-24","g":"2026-12-08"},
     "8767723002": {"t":"Data Science Intern, Algorithms (Summer 2027 - SF/NYC)","f":"2026-10-24"},
     "8767726002": {"t":"Software Engineer Intern, Backend (Summer 2027 - SF)","f":"2026-10-24","g":"2026-12-02"},
@@ -198,7 +198,7 @@
     "8916924002": {"t":"Senior Product Manager, Rider ML/AI","f":"2026-10-27"},
     "8916976002": {"t":"Senior Actuarial Analyst","f":"2026-11-03","g":"2026-12-03"},
     "8916983002": {"t":"Senior Actuarial Analyst","f":"2026-11-03","g":"2026-12-03"},
-    "8917063002": {"t":"Senior Actuarial Analyst","f":"2026-11-03"},
+    "8917063002": {"t":"Senior Actuarial Analyst","f":"2026-11-03","g":"2026-12-17"},
     "8917426002": {"t":"Staff Product Manager I, Base Pricing","f":"2026-10-29"},
     "8917641002": {"t":"Engineering Manager, Developer Experience - LUS","f":"2026-11-12"},
     "8917801002": {"t":"Gestionnaire en ingénierie, Expérience Développeur - LUS","f":"2026-11-12"},
@@ -272,7 +272,7 @@
     "8966058002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
     "8966062002": {"t":"Associate Counsel, Corporate","f":"2026-12-02"},
     "8966127002": {"t":"Partenaire exécutif(ve) d’affaires","f":"2026-12-03"},
-    "8967056002": {"t":"Field Trainer, AV Repair Operations","f":"2026-12-04"},
+    "8967056002": {"t":"Field Trainer, AV Repair Operations","f":"2026-12-04","g":"2026-12-17"},
     "8967678002": {"t":"Staff Engineer, Luxury","f":"2026-12-02"},
     "8968566002": {"t":"Senior Product Manager, New Driver Experience","f":"2026-12-03"},
     "8969133002": {"t":"Autonomous Vehicle Technician Training Manager","f":"2026-12-04","g":"2026-12-15"},
@@ -293,6 +293,7 @@
     "8979058002": {"t":"Group Product Manager, Loyalty & Memberships","f":"2026-12-10"},
     "8979067002": {"t":"Senior Software Engineer, Rider","f":"2026-12-10"},
     "8979257002": {"t":"Data Engineer, Safety & Customer Care","f":"2026-12-11"},
+    "8982324002": {"t":"Product Manager, Rider App","f":"2026-12-17"},
     "8982327002": {"t":"Data Scientist, Causal Inference - Offerings","f":"2026-12-11"},
     "8982329002": {"t":"Analytics Lead, Rider","f":"2026-12-11"},
     "8982342002": {"t":"Senior Software Engineer, iOS","f":"2026-12-11"},
@@ -302,6 +303,7 @@
     "8984772002": {"t":"Director, Indirect Tax","f":"2026-12-15"},
     "8985681002": {"t":"Senior Product Manager, Rider Products & Experience","f":"2026-12-15"},
     "8985701002": {"t":"Product Manager, Core Maps","f":"2026-12-15"},
-    "8985801002": {"t":"Senior Product Manager, Rider Products & Experience","f":"2026-12-15"}
+    "8985801002": {"t":"Senior Product Manager, Rider Products & Experience","f":"2026-12-15"},
+    "8986952002": {"t":"Data Scientist, Algorithms - Integrity & Identity","f":"2026-12-17"}
   }
 }

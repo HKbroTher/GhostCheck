@@ -191,7 +191,7 @@
     "8431829": {"t":"Enterprise Account Executive","f":"2026-12-15"},
     "8439638": {"t":"Emerging Enterprise Account Executive, SLED","f":"2026-12-05"},
     "8442315": {"t":"Senior Security Technical Program Manager","f":"2026-12-04"},
-    "8442430": {"t":"Nonprofit Account Executive","f":"2026-12-04"},
+    "8442430": {"t":"Nonprofit Account Executive","f":"2026-12-04","g":"2026-12-17"},
     "8443370": {"t":"Software Engineer Intern","f":"2026-12-10"},
     "8443383": {"t":"Software Engineer Intern","f":"2026-12-10"},
     "8443434": {"t":"Software Engineer Intern","f":"2026-12-10"},
@@ -208,6 +208,7 @@
     "8471902": {"t":"Head of Global Business Recruiting","f":"2026-12-10","g":"2026-12-15"},
     "8476130": {"t":"Senior Software Engineer, Search Infrastructure","f":"2026-12-11"},
     "8486270": {"t":"Senior Software Engineer, AI Teammates Platform","f":"2026-12-15"},
-    "8486848": {"t":"Pricing Strategy Director","f":"2026-12-16"}
+    "8486848": {"t":"Pricing Strategy Director","f":"2026-12-16"},
+    "8496458": {"t":"Senior Software Engineer, Product","f":"2026-12-17"}
   }
 }

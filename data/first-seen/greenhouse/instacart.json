@@ -203,8 +203,8 @@
     "8465330": {"t":"Corporate Legal Manager","f":"2026-12-09"},
     "8465676": {"t":"Senior Manager, Integrated Growth Marketing: GTM Lead","f":"2026-12-09"},
     "8465746": {"t":"Senior Manager, Integrated Growth Marketing: GTM Lead","f":"2026-12-09"},
-    "8469344": {"t":"Applied AI Lead","f":"2026-12-10"},
-    "8469346": {"t":"Applied AI Lead","f":"2026-12-10"},
+    "8469344": {"t":"Applied AI Lead","f":"2026-12-10","g":"2026-12-17"},
+    "8469346": {"t":"Applied AI Lead","f":"2026-12-10","g":"2026-12-17"},
     "8469590": {"t":"Manager, Policy Communications (West, Canada & Social Impact)","f":"2026-12-09"},
     "8469950": {"t":"Senior Solutions Architect","f":"2026-12-09"},
     "8470855": {"t":"IP Counsel","f":"2026-12-10"},
@@ -223,6 +223,7 @@
     "8487972": {"t":"Machine Learning PhD Intern, Economics","f":"2026-12-16"},
     "8488077": {"t":"Senior Engineering Manager, ML Infrastructure & Generative AI Platform","f":"2026-12-16"},
     "8488078": {"t":"Senior Engineering Manager, ML Infrastructure & Generative AI Platform","f":"2026-12-16"},
-    "8488266": {"t":"Senior Engineering Manager, CV Platform","f":"2026-12-16"}
+    "8488266": {"t":"Senior Engineering Manager, CV Platform","f":"2026-12-16"},
+    "8488275": {"t":"Data Science PhD Intern","f":"2026-12-17"}
   }
 }
