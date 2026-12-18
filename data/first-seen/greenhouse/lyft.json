@@ -5,7 +5,7 @@
   "since": "2026-10-24",
   "jobs": {
     "8402813002": {"t":"Applied Scientist- Pricing, Dynamic Pricing & Offer Selection","f":"2026-10-24","g":"2026-10-31"},
-    "8430552002": {"t":"Senior Machine Learning Engineer, Recommendations","f":"2026-10-24"},
+    "8430552002": {"t":"Senior Machine Learning Engineer, Recommendations","f":"2026-10-24","g":"2026-12-18"},
     "8445493002": {"t":"Senior Software Engineer, Lyft Business","f":"2026-10-24"},
     "8483261002": {"t":"Business Systems Engineer, Oracle STP","f":"2026-10-24","g":"2026-11-05"},
     "8503985002": {"t":"Analytics Lead, Market Insights","f":"2026-10-24"},
@@ -304,6 +304,11 @@
     "8985681002": {"t":"Senior Product Manager, Rider Products & Experience","f":"2026-12-15"},
     "8985701002": {"t":"Product Manager, Core Maps","f":"2026-12-15"},
     "8985801002": {"t":"Senior Product Manager, Rider Products & Experience","f":"2026-12-15"},
-    "8986952002": {"t":"Data Scientist, Algorithms - Integrity & Identity","f":"2026-12-17"}
+    "8986952002": {"t":"Data Scientist, Algorithms - Integrity & Identity","f":"2026-12-17"},
+    "8988738002": {"t":"Staff Data Scientist, Rider Experience","f":"2026-12-18"},
+    "8989165002": {"t":"Staff Data Scientist, Rider Experience","f":"2026-12-18"},
+    "8989741002": {"t":"Executive Business Partner","f":"2026-12-18"},
+    "8989760002": {"t":"Claims Partner Manager","f":"2026-12-18"},
+    "8989764002": {"t":"Customs Compliance Manager","f":"2026-12-18"}
   }
 }

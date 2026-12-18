@@ -21,7 +21,9 @@
     "5732855004": {"t":"Software Engineer, Website","f":"2026-10-24"},
     "5752684004": {"t":"Forward-Deployed Engineer","f":"2026-10-24"},
     "5752956004": {"t":"Account Executive-Startups, EMEA (French or German Speaker)","f":"2026-10-24"},
+    "5752958004": {"t":"Account Executive, Startups, Activations","f":"2026-12-18"},
     "5778418004": {"t":"Forward-Deployed Engineer","f":"2026-10-24"},
+    "5788954004": {"t":"Software Engineer, Trust & Safety","f":"2026-12-18"},
     "5789770004": {"t":"Account Executive, Startups, Install Base","f":"2026-10-24"},
     "5796302004": {"t":"Solutions Architect","f":"2026-10-24"},
     "5798406004": {"t":"Software Engineer, AI Gateway","f":"2026-10-24"},
@@ -31,6 +33,7 @@
     "5825469004": {"t":"Strategic Cloud Partnerships Lead","f":"2026-10-24"},
     "5841911004": {"t":"Account Executive, Majors (APAC)","f":"2026-10-24"},
     "5844601004": {"t":"Partner Lead, EMEA","f":"2026-10-24","g":"2026-11-21"},
+    "5848322004": {"t":"Majors Account Executive, DACH","f":"2026-12-18"},
     "5855000004": {"t":"Strategic Finance Manager, Product","f":"2026-10-24"},
     "5971203004": {"t":"Startups Program Lead","f":"2026-10-24","g":"2026-10-28"},
     "5974107004": {"t":"Director, Commercial Sales, EMEA","f":"2026-10-24","g":"2026-11-05"},
@@ -50,7 +53,7 @@
     "6111332004": {"t":"Security Software Engineer, Detection & Response","f":"2026-10-24","g":"2026-11-30"},
     "6112845004": {"t":"Senior Technical Account Manager","f":"2026-10-24"},
     "6113157004": {"t":"Software Engineer, Compute","f":"2026-10-24","g":"2026-11-03"},
-    "6115908004": {"t":"Engineering Manager, Dashboard","f":"2026-10-24"},
+    "6115908004": {"t":"Engineering Manager","f":"2026-10-24"},
     "6119765004": {"t":"Integrated Campaigns Manager","f":"2026-10-24","g":"2026-12-15"},
     "6119846004": {"t":"Head of Solutions Architecture, Startups","f":"2026-10-24"},
     "6120051004": {"t":"Head of Professional Services","f":"2026-10-24","g":"2026-12-11"},
@@ -124,6 +127,8 @@
     "6282412004": {"t":"Senior Finance Engineer","f":"2026-12-08"},
     "6284012004": {"t":"Equity Plan Manager","f":"2026-12-08"},
     "6288853004": {"t":"Software Engineer, Full-Stack","f":"2026-12-16"},
-    "6293501004": {"t":"Solutions Architect Lead, Japan","f":"2026-12-16"}
+    "6293501004": {"t":"Solutions Architect Lead, Japan","f":"2026-12-16"},
+    "6297106004": {"t":"Senior Partner Manager","f":"2026-12-18"},
+    "6298893004": {"t":"Account Executive, Startups, Activations","f":"2026-12-18"}
   }
 }

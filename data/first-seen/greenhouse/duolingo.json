@@ -52,7 +52,7 @@
     "8827944002": {"t":"Staff Product Manager, Learning","f":"2026-10-24"},
     "8851677002": {"t":"Ad Sales Lead, Programmatic","f":"2026-10-24"},
     "8858331002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24","g":"2026-12-04"},
-    "8858333002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24"},
+    "8858333002": {"t":"Proctor Quality and Learning Manager, Scaling Operations","f":"2026-10-24","g":"2026-12-18"},
     "8863967002": {"t":"Illustrator, Intern","f":"2026-10-24","g":"2026-11-07"},
     "8875080002": {"t":"Staff Technical Program Manager, Growth","f":"2026-10-24"},
     "8881612002": {"t":"AI Research Engineer, New PhD Graduate","f":"2026-10-24"},
@@ -94,6 +94,8 @@
     "8974266002": {"t":"Technical Animator, Thrive Intern","f":"2026-12-08"},
     "8979122002": {"t":"Director of Product Design","f":"2026-12-09"},
     "8981476002": {"t":"Senior Staff Product Manager, Kids","f":"2026-12-10"},
-    "8982141002": {"t":"Senior Engineering Manager, Growth","f":"2026-12-11"}
+    "8982141002": {"t":"Senior Engineering Manager, Growth","f":"2026-12-11"},
+    "8990736002": {"t":"Senior Growth Marketing Manager, Japan","f":"2026-12-18"},
+    "8990927002": {"t":"Creator & Social Marketing Manager","f":"2026-12-18"}
   }
 }
