@@ -37,7 +37,7 @@
     "8733672002": {"t":"Senior Localization Program Manager","f":"2026-10-24","g":"2026-11-02"},
     "8747077002": {"t":"VP of Product, Growth and Monetization","f":"2026-10-24"},
     "8747099002": {"t":"Senior Product Manager, Notifications","f":"2026-10-24","g":"2026-11-14"},
-    "8747171002": {"t":"Senior Product Manager, Growth","f":"2026-10-24"},
+    "8747171002": {"t":"Senior Product Manager, Growth","f":"2026-10-24","g":"2026-12-19"},
     "8750456002": {"t":"Staff Product Researcher","f":"2026-10-24","g":"2026-11-04"},
     "8750527002": {"t":"Senior Data Scientist, User Growth","f":"2026-10-24","g":"2026-11-03"},
     "8750636002": {"t":"Senior Data Scientist, Growth Forecasting","f":"2026-10-24","g":"2026-11-18"},
@@ -96,6 +96,7 @@
     "8981476002": {"t":"Senior Staff Product Manager, Kids","f":"2026-12-10"},
     "8982141002": {"t":"Senior Engineering Manager, Growth","f":"2026-12-11"},
     "8990736002": {"t":"Senior Growth Marketing Manager, Japan","f":"2026-12-18"},
-    "8990927002": {"t":"Creator & Social Marketing Manager","f":"2026-12-18"}
+    "8990927002": {"t":"Creator & Social Marketing Manager","f":"2026-12-18"},
+    "8992840002": {"t":"Senior AI Research Engineer, Chess","f":"2026-12-19"}
   }
 }

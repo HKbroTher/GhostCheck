@@ -56,7 +56,7 @@
     "8044767": {"t":"Senior Backend Engineer, IAM","f":"2026-10-24"},
     "8048988": {"t":"Staff Software Engineer, Media Experience","f":"2026-10-24","g":"2026-11-10"},
     "8049518": {"t":"Client Account Manager, Large Customer Sales (Tech)","f":"2026-10-24"},
-    "8049762": {"t":"Staff Technical Program Manager","f":"2026-10-24"},
+    "8049762": {"t":"Staff Technical Program Manager","f":"2026-10-24","g":"2026-12-19"},
     "8049901": {"t":"Staff Software Engineer, DevPlatform","f":"2026-10-24"},
     "8060775": {"t":"Senior Staff Software Engineer, Client Architecture","f":"2026-10-24","g":"2026-11-13"},
     "8072076": {"t":"Staff Data Scientist - Ads Measurement, Signals, Privacy","f":"2026-10-24"},
@@ -77,7 +77,7 @@
     "8110339": {"t":"Senior Data Scientist, Safety","f":"2026-10-24"},
     "8114666": {"t":"Client Partner, Startups","f":"2026-12-05"},
     "8120503": {"t":"Senior Product Manager, Ads -  Shopping Catalogs","f":"2026-10-24","g":"2026-11-04"},
-    "8120566": {"t":"Staff Product Designer, Presence","f":"2026-10-24","g":"2026-11-05"},
+    "8120566": {"t":"Staff Product Designer, Presence","f":"2026-10-24"},
     "8121099": {"t":"Country Lead, Business Marketing, UK","f":"2026-10-24","g":"2026-12-16"},
     "8122606": {"t":"Senior Staff Machine Learning Engineer, Feed Relevance","f":"2026-10-24"},
     "8122887": {"t":"Principal UX Engineer, Ads","f":"2026-10-24","g":"2026-12-18"},
@@ -88,7 +88,7 @@
     "8128860": {"t":"Senior Backend Engineer, Compliance Engineering","f":"2026-10-24"},
     "8130697": {"t":"Senior Litigation Paralegal","f":"2026-10-24","g":"2026-10-30"},
     "8131228": {"t":"Staff Software Engineer , Observability","f":"2026-10-24"},
-    "8139781": {"t":"Software Engineer, Content Platform","f":"2026-10-24"},
+    "8139781": {"t":"Software Engineer, Content Platform","f":"2026-10-24","g":"2026-12-19"},
     "8140121": {"t":"Senior Client Partner, Large Customer Sales (Big Box Retail)","f":"2026-10-24"},
     "8142128": {"t":"Director, Intellectual Property","f":"2026-10-24"},
     "8143677": {"t":"Community Manager – French Speaking (12-Month Contract)","f":"2026-10-24"},
@@ -207,7 +207,7 @@
     "8368600": {"t":"Senior Staff Machine Learning Engineer, Ads Ranking","f":"2026-11-20"},
     "8369169": {"t":"Senior Staff SRE, Site Experience","f":"2026-11-10"},
     "8369767": {"t":"Senior SRE, Site Experience","f":"2026-11-10"},
-    "8372525": {"t":"Senior Manager, Mid-Market Sales (Signature Goods)","f":"2026-11-11"},
+    "8372525": {"t":"Senior Manager, Mid-Market Sales (Signature Goods)","f":"2026-11-11","g":"2026-12-19"},
     "8373909": {"t":"Engineering Manager, Reddit Perspectives","f":"2026-12-04"},
     "8379092": {"t":"Engineering Manager, Ranking Platform","f":"2026-11-12"},
     "8382925": {"t":"Staff Machine Learning Engineer, Ads Foundational Representations","f":"2026-11-12"},
@@ -294,6 +294,8 @@
     "8487714": {"t":"Senior Marketing Science Partner, App Dev - EMEA","f":"2026-12-16"},
     "8487952": {"t":"Global Head of Partner Enablement","f":"2026-12-16"},
     "8495460": {"t":"Learning Architect, AI Readiness","f":"2026-12-17"},
-    "8498140": {"t":"Revenue Strategy & Operations Lead","f":"2026-12-18"}
+    "8498140": {"t":"Revenue Strategy & Operations Lead","f":"2026-12-18"},
+    "8500842": {"t":"Trust & Safety Policy - User Rights Policy Senior Specialist (IE)","f":"2026-12-19"},
+    "8501777": {"t":"Senior Business Engineer - Ads","f":"2026-12-19"}
   }
 }

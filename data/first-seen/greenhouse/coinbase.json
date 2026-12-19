@@ -74,7 +74,7 @@
     "8083051": {"t":"Staff Applied Data Scientist, Pricing","f":"2026-11-03","g":"2026-12-18"},
     "8083906": {"t":"Customer Support Specialist II-3","f":"2026-11-04","g":"2026-11-25"},
     "8088201": {"t":"Senior Mobile Engineer, (iOS/Android)","f":"2026-10-24"},
-    "8089161": {"t":"Manager, WFM Compliance Operations","f":"2026-10-24"},
+    "8089161": {"t":"Manager, WFM Compliance Operations","f":"2026-10-24","g":"2026-12-19"},
     "8092651": {"t":"Senior Software Engineer, Backend (Consumer - Growth Foundations)","f":"2026-10-24"},
     "8093264": {"t":"Corporate Accounting Manager","f":"2026-10-24"},
     "8094196": {"t":"Senior Software Engineer- Blockchain Network","f":"2026-10-24","g":"2026-12-15"},
@@ -124,7 +124,7 @@
     "8166218": {"t":"Staff Software Engineer, Enterprise Apps","f":"2026-10-24"},
     "8167571": {"t":"Staff Software Engineer, Security Platform","f":"2026-10-24"},
     "8167666": {"t":"Manager, GRC","f":"2026-10-24"},
-    "8168315": {"t":"Software Engineer Intern","f":"2026-10-24"},
+    "8168315": {"t":"Software Engineer Intern","f":"2026-10-24","g":"2026-12-19"},
     "8168322": {"t":"Associate Product Manager Intern","f":"2026-10-24"},
     "8172100": {"t":"Senior Software Engineer, Core Infra Systems","f":"2026-10-24"},
     "8173991": {"t":"Accounting Intern","f":"2026-10-24"},
@@ -402,7 +402,7 @@
     "8434567": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-10"},
     "8434570": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-10"},
     "8434599": {"t":"Complaints Analyst III","f":"2026-12-02","g":"2026-12-07"},
-    "8434913": {"t":"Marketing Insights Analyst, Growth Marketing","f":"2026-12-02"},
+    "8434913": {"t":"Marketing Insights Analyst, Growth Marketing","f":"2026-12-02","g":"2026-12-19"},
     "8437953": {"t":"Senior Product Manager - International","f":"2026-12-07"},
     "8439388": {"t":"Cyber Defense & Response Engineer","f":"2026-12-04"},
     "8439393": {"t":"Lead Analyst, Insider Threat","f":"2026-12-10"},
@@ -436,6 +436,7 @@
     "8485330": {"t":"Senior Manager, US Policy","f":"2026-12-18"},
     "8497265": {"t":"Staff Technical Program Manager","f":"2026-12-17"},
     "8498908": {"t":"Senior Product Manager, Derivatives","f":"2026-12-18"},
-    "8499597": {"t":"Inbound Specialist II, Premium & Wealth","f":"2026-12-18"}
+    "8499597": {"t":"Inbound Specialist II, Premium & Wealth","f":"2026-12-18"},
+    "8501912": {"t":"People Operations Associate Generalist","f":"2026-12-19"}
   }
 }

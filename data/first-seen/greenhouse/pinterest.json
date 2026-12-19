@@ -38,7 +38,7 @@
     "7684577": {"t":"Staff Qualitative UX Researcher, Monetization","f":"2026-10-24","g":"2026-11-13"},
     "7685466": {"t":"Principal Software Engineer, ML & Media Infra","f":"2026-10-30"},
     "7697137": {"t":"Machine Learning Engineer II, Responsible AI","f":"2026-10-24"},
-    "7718015": {"t":"Senior Product Manager, Deceptive Content","f":"2026-10-24"},
+    "7718015": {"t":"Senior Product Manager, Deceptive Content","f":"2026-10-24","g":"2026-12-19"},
     "7746407": {"t":"Sr. Agency Lead, Dentsu/Havas","f":"2026-10-24","g":"2026-11-10"},
     "7746946": {"t":"Sr. Staff Software Engineer, Data Product Platform","f":"2026-10-24"},
     "7763557": {"t":"Sr. Manager, Programmatic Ads Sales","f":"2026-10-24","g":"2026-10-27"},
@@ -141,7 +141,7 @@
     "8214745": {"t":"Software Engineering Intern 2027 (Zurich)","f":"2026-10-24"},
     "8214757": {"t":"Machine Learning Intern 2027 (Zurich)","f":"2026-10-24"},
     "8214783": {"t":"Sales Analytics Intern 2027 (USA)","f":"2026-11-13"},
-    "8214788": {"t":"Solutions Engineer Intern 2027 (USA)","f":"2026-10-24"},
+    "8214788": {"t":"Solutions Engineer Intern 2027 (USA)","f":"2026-10-24","g":"2026-12-19"},
     "8219728": {"t":"Lead Ads Product Marketing Manager, RMNs & CPG","f":"2026-11-30"},
     "8223489": {"t":"Client Account Manager II, Beauty CPG","f":"2026-10-24","g":"2026-10-30"},
     "8226679": {"t":"Sr. Measurement Partner","f":"2026-10-24","g":"2026-11-25"},
@@ -153,7 +153,7 @@
     "8233213": {"t":"Sr. Client Account Manager, Luxury Fashion","f":"2026-10-24"},
     "8234002": {"t":"Sr. Manager, Machine Learning Engineering, Ads Measurement Products","f":"2026-10-24","g":"2026-10-30"},
     "8234110": {"t":"Sr. Lead Counsel, Labor & Employment","f":"2026-10-24"},
-    "8234538": {"t":"Senior Product Manager, Privacy-Centric Measurement","f":"2026-10-30"},
+    "8234538": {"t":"Senior Product Manager, Privacy-Centric Measurement","f":"2026-10-30","g":"2026-12-19"},
     "8234540": {"t":"Sr. Staff Product Manager, Measurement","f":"2026-10-24","g":"2026-12-09"},
     "8234555": {"t":"Director, Machine Learning Engineering, Ads Measurement","f":"2026-10-24","g":"2026-12-09"},
     "8238389": {"t":"Sr. Product Manager, Data and Signals Intelligence","f":"2026-10-24"},
@@ -296,6 +296,7 @@
     "8470797": {"t":"Manager II, Engineering – Conversion Ingestion","f":"2026-12-16"},
     "8474621": {"t":"Sales Financial Analyst II","f":"2026-12-18"},
     "8475845": {"t":"Sr. Client Account Manager, Financial Services","f":"2026-12-15"},
-    "8486227": {"t":"Sr. Payroll Analyst","f":"2026-12-16"}
+    "8486227": {"t":"Sr. Payroll Analyst","f":"2026-12-16"},
+    "8495523": {"t":"IT Helpdesk Specialist II","f":"2026-12-19"}
   }
 }

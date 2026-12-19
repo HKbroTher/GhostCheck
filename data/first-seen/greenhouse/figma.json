@@ -85,7 +85,7 @@
     "6134770004": {"t":"Product Manager, FigJam","f":"2026-11-03"},
     "6135656004": {"t":"Manager, Design - Systems & Infrastructure","f":"2026-10-24","g":"2026-11-16"},
     "6138981004": {"t":"Manager, Software Engineering - AI Platform","f":"2026-10-24"},
-    "6143018004": {"t":"Director, Strategic Sales (Berlin, Germany)","f":"2026-10-24"},
+    "6143018004": {"t":"Director, Strategic Sales (Berlin, Germany)","f":"2026-10-24","g":"2026-12-19"},
     "6143238004": {"t":"Software Engineer Intern (Summer 2027)","f":"2026-10-24"},
     "6144873004": {"t":"Manager, Customer Success (Tokyo, Japan)","f":"2026-10-24"},
     "6147761004": {"t":"Executive Assistant, Sales (São Paulo, Brazil)","f":"2026-10-24"},
@@ -152,12 +152,12 @@
     "6231582004": {"t":"Developer Advocate, Payload","f":"2026-11-03"},
     "6231832004": {"t":"Customer Activation Manager (Tokyo, Japan)","f":"2026-10-27"},
     "6231956004": {"t":"Account Executive, Enterprise (São Paulo, Brazil)","f":"2026-10-30"},
-    "6232410004": {"t":"Business Systems Architect","f":"2026-10-27"},
+    "6232410004": {"t":"Business Systems Architect","f":"2026-10-27","g":"2026-12-19"},
     "6232422004": {"t":"Manager, Customer Success - Figma Weave (New York, United States)","f":"2026-10-27"},
     "6232528004": {"t":"Director, Creative Brand Experience","f":"2026-11-10"},
     "6232541004": {"t":"Customer Success Manager - Figma Weave (New York, United States)","f":"2026-10-28","g":"2026-12-04"},
     "6232584004": {"t":"Customer Success Manager - Figma Weave  (London, United Kingdom)","f":"2026-10-27"},
-    "6233040004": {"t":"Data & Integration Engineer, Business Systems","f":"2026-10-28"},
+    "6233040004": {"t":"Data & Integration Engineer, Business Systems","f":"2026-10-28","g":"2026-12-19"},
     "6233043004": {"t":"AI Engineer, Internal Tools","f":"2026-10-28"},
     "6233207004": {"t":"Technical Quality Specialist - Figma Weave (Singapore)","f":"2026-10-26","g":"2026-11-20"},
     "6235005004": {"t":"Product Partner Manager, Scaled","f":"2026-10-28","g":"2026-12-05"},
@@ -174,7 +174,7 @@
     "6239628004": {"t":"Technical Recruiter (London, United Kingdom)","f":"2026-11-03","g":"2026-12-16"},
     "6239959004": {"t":"Senior Account Executive - Figma Weave","f":"2026-11-07","g":"2026-12-18"},
     "6240900004": {"t":"People Operations Coordinator","f":"2026-11-04","g":"2026-11-11"},
-    "6241542004": {"t":"PhD Intern, Software Engineer - Interaction Design (2027)","f":"2026-11-05"},
+    "6241542004": {"t":"PhD Intern, Software Engineer - Interaction Design (2027)","f":"2026-11-05","g":"2026-12-19"},
     "6242561004": {"t":"Software Engineer - Application Platform","f":"2026-11-07"},
     "6242701004": {"t":"Researcher, AI Evaluations","f":"2026-11-09"},
     "6243897004": {"t":"Account Executive - Figma Weave (London, United Kingdom)","f":"2026-11-06"},
@@ -238,6 +238,7 @@
     "6291419004": {"t":"Communications Manager (São Paulo, Brazil)","f":"2026-12-16"},
     "6291572004": {"t":"Manager, Sales - Figma Weave (New York, United States)","f":"2026-12-17"},
     "6293029004": {"t":"International Communications Manager (London, United Kingdom)","f":"2026-12-18"},
-    "6295398004": {"t":"Sales Operations Manager (London, United Kingdom)","f":"2026-12-18"}
+    "6295398004": {"t":"Sales Operations Manager (London, United Kingdom)","f":"2026-12-18"},
+    "6298084004": {"t":"Technical Program Manager, Business Systems","f":"2026-12-19"}
   }
 }
