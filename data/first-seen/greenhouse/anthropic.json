@@ -1050,8 +1050,8 @@
     "5505998008": {"t":"Vendor Operations Specialist","f":"2026-12-11","g":"2026-12-16"},
     "5506000008": {"t":"Research Engineer / Scientist,  Pretraining Alignment","f":"2026-12-09"},
     "5506181008": {"t":"Corporate Finance & Strategy, Applied Research","f":"2026-12-17"},
-    "5506255008": {"t":"Enterprise Account Executive - Banking","f":"2026-12-10"},
-    "5506257008": {"t":"Enterprise Account Executive - Insurance","f":"2026-12-10"},
+    "5506255008": {"t":"Enterprise Account Executive - Banking","f":"2026-12-10","g":"2026-12-20"},
+    "5506257008": {"t":"Enterprise Account Executive - Insurance","f":"2026-12-10","g":"2026-12-20"},
     "5506332008": {"t":"Treasury, Commodities Risk Management","f":"2026-12-09"},
     "5506389008": {"t":"UK & Nordics Communications Lead","f":"2026-12-10"},
     "5506393008": {"t":"EMEA Communications Associate","f":"2026-12-10"},
@@ -1130,6 +1130,7 @@
     "5514560008": {"t":"Research Operations, Security Labs","f":"2026-12-19"},
     "5515203008": {"t":"Applied AI Architect, Cyber Partnerships","f":"2026-12-19"},
     "5515271008": {"t":"Staff+ Security Engineer, Public Sector","f":"2026-12-19"},
-    "5515668008": {"t":"Staff+ Hypervisor Engineer, Security Labs","f":"2026-12-19"}
+    "5515668008": {"t":"Staff+ Hypervisor Engineer, Security Labs","f":"2026-12-19"},
+    "5515771008": {"t":"Finance Systems Integration Engineer","f":"2026-12-20"}
   }
 }
