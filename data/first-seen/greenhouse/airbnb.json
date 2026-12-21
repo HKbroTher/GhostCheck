@@ -227,7 +227,7 @@
     "8306555": {"t":"Spécialiste AirCover, Expérience client en réclamations","f":"2026-10-29","g":"2026-12-02"},
     "8307226": {"t":"Staff Software Engineer AI, Platform","f":"2026-10-30","g":"2026-11-03"},
     "8311558": {"t":"Senior Counsel, Product Privacy","f":"2026-10-24"},
-    "8312713": {"t":"Systems Engineer, Tech Foundations (Jira cloud)","f":"2026-10-24"},
+    "8312713": {"t":"Systems Engineer, Tech Foundations (Jira cloud)","f":"2026-10-24","g":"2026-12-21"},
     "8316130": {"t":"Manager, Engineering, Dev AI","f":"2026-10-24","g":"2026-12-18"},
     "8316843": {"t":"Connectivity Partner Manager","f":"2026-10-24"},
     "8318103": {"t":"Senior Compliance Lead - Cities, EMEA","f":"2026-10-24","g":"2026-12-11"},
@@ -241,7 +241,7 @@
     "8325761": {"t":"Senior Enablement Manager - API","f":"2026-11-10"},
     "8325813": {"t":"Senior Software Engineer, UI Tooling (Full Stack iOS)","f":"2026-10-28","g":"2026-11-24"},
     "8326765": {"t":"Lead, Quality","f":"2026-11-13","g":"2026-11-17"},
-    "8327049": {"t":"Supervisor - Trust and Safety Operations","f":"2026-10-28"},
+    "8327049": {"t":"Supervisor - Trust and Safety Operations","f":"2026-10-28","g":"2026-12-21"},
     "8327439": {"t":"Senior Communications Lead, India","f":"2026-11-03","g":"2026-11-26"},
     "8327611": {"t":"Lead, Quality","f":"2026-10-28","g":"2026-11-20"},
     "8327789": {"t":"Emergency Response Manager, APAC","f":"2026-11-03"},
@@ -283,7 +283,7 @@
     "8351393": {"t":"Senior Influencer Manager","f":"2026-11-04","g":"2026-11-16"},
     "8351417": {"t":"Senior Machine Learning Engineer, Relevance","f":"2026-11-04"},
     "8351488": {"t":"Senior Market Manager, Luxe","f":"2026-11-04"},
-    "8351513": {"t":"Market Manager, Hotels","f":"2026-11-18"},
+    "8351513": {"t":"Market Manager, Hotels","f":"2026-11-18","g":"2026-12-21"},
     "8352713": {"t":"Manager, Premium Support","f":"2026-11-17","g":"2026-11-20"},
     "8354382": {"t":"Senior Manager, Business Technology","f":"2026-11-05","g":"2026-11-25"},
     "8355483": {"t":"Lead Program Manager, Design","f":"2026-11-12","g":"2026-12-09"},
@@ -406,7 +406,7 @@
     "8485956": {"t":"Programs and Business Operations Lead, Partnerships","f":"2026-12-18"},
     "8486645": {"t":"Senior Lead Program Manager, In House","f":"2026-12-16"},
     "8490917": {"t":"Lead Program Manager, Marketing, APAC","f":"2026-12-18"},
-    "8491842": {"t":"Support Specialist, Safety","f":"2026-12-16"},
+    "8491842": {"t":"Support Specialist, Safety","f":"2026-12-16","g":"2026-12-21"},
     "8493919": {"t":"CRM & Engagement Manager (12 Month Fixed-Term Contract)","f":"2026-12-17"},
     "8495251": {"t":"Senior Integration Engineer","f":"2026-12-16","g":"2026-12-18"},
     "8495284": {"t":"Complex Claims Manager","f":"2026-12-18"},
@@ -430,6 +430,7 @@
     "8501993": {"t":"Market Manager","f":"2026-12-19"},
     "8502033": {"t":"Market Manager, Hotels","f":"2026-12-19"},
     "8502065": {"t":"Market Manager","f":"2026-12-19"},
+    "8504743": {"t":"Hotels Country Lead","f":"2026-12-21"},
     "8505589": {"t":"Senior Reputation Manager, Japan","f":"2026-12-20"}
   }
 }
