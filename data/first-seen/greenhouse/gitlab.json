@@ -299,7 +299,7 @@
     "8921380002": {"t":"Engineering Manager, Architecture Engineering: Async","f":"2026-10-29"},
     "8921443002": {"t":"Commercial Account Executive, Belux","f":"2026-11-06"},
     "8922013002": {"t":"Senior Data Scientist, Enterprise Analytics","f":"2026-10-31"},
-    "8922062002": {"t":"Senior Manager, Data Science","f":"2026-10-31"},
+    "8922062002": {"t":"Senior Manager, Data Science","f":"2026-10-31","g":"2026-12-22"},
     "8922249002": {"t":"Intermediate Fullstack Engineer, Subscription Lifecycle","f":"2026-11-04"},
     "8922427002": {"t":"Backend Engineer, Source Code: Repository Services (Ruby)","f":"2026-10-30"},
     "8922693002": {"t":"Staff Technical Writer","f":"2026-11-17"},
@@ -450,7 +450,7 @@
     "8974924002": {"t":"Senior Manager, Global Events","f":"2026-12-08"},
     "8976375002": {"t":"Community & Belonging Partner","f":"2026-12-19"},
     "8976511002": {"t":"Strategic Account Executive - SoCal","f":"2026-12-10"},
-    "8976546002": {"t":"Director, Ecosystem Operations","f":"2026-12-08"},
+    "8976546002": {"t":"Director, Ecosystem Operations","f":"2026-12-08","g":"2026-12-22"},
     "8976624002": {"t":"Engineering Manager, GitLab Ecosystem","f":"2026-12-18"},
     "8976711002": {"t":"Staff Solutions Architect AI Subject Matter Expert - Public Sector","f":"2026-12-16","g":"2026-12-18"},
     "8977003002": {"t":"Regional Sales Director - California","f":"2026-12-10"},
@@ -476,6 +476,7 @@
     "8985127002": {"t":"Senior Renewals Manager - France","f":"2026-12-16"},
     "8986265002": {"t":"Recruiter, Sales (EMEA) - German Speaking","f":"2026-12-16"},
     "8986627002": {"t":"Strategic Account Executive - Spain","f":"2026-12-16"},
+    "8987314002": {"t":"Principal Product Manager, AI Software Factory","f":"2026-12-22"},
     "8987324002": {"t":"Senior Product Manager, Authentication","f":"2026-12-16"},
     "8987667002": {"t":"Senior UX Designer, Marketing","f":"2026-12-16"},
     "8987961002": {"t":"Senior Software Engineer - AI Engineering: Agent Foundations","f":"2026-12-21"},
@@ -490,6 +491,7 @@
     "8992239002": {"t":"Renewals Manager - Benelux","f":"2026-12-19"},
     "8992489002": {"t":"Ecosystem Sales Manager - Benelux","f":"2026-12-19"},
     "8992693002": {"t":"Commercial Account Executive, Benelux","f":"2026-12-21"},
-    "8993229002": {"t":"Staff Product Manager, Secrets Manager","f":"2026-12-21"}
+    "8993229002": {"t":"Staff Product Manager, Secrets Manager","f":"2026-12-21"},
+    "8995056002": {"t":"Strategic Pursuits  Account Executive, UKI","f":"2026-12-22"}
   }
 }
