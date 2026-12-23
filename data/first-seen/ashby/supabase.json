@@ -10,7 +10,7 @@
     "2e718684-4f75-4a99-8d6b-3b6bd44e4228": {"t":"Multigres Engineer","f":"2026-10-24"},
     "3ab0b926-c9b5-4197-aff2-88d5bf009e13": {"t":"Software Engineer - Functions (Compute)","f":"2026-10-24"},
     "3b5d54ca-741b-45ac-bd3f-31605a0d3541": {"t":"AI Platform Engineer","f":"2026-10-24"},
-    "4eb14408-51e6-4c58-812a-3782d5c0b045": {"t":"Platform Engineer - Compute Capacity","f":"2026-10-24"},
+    "4eb14408-51e6-4c58-812a-3782d5c0b045": {"t":"Platform Engineer - Compute Capacity","f":"2026-10-24","g":"2026-12-23"},
     "4ee6b96f-cc38-4531-aadd-7ff0f8e87e25": {"t":"Red Team Lead","f":"2026-11-20","g":"2026-12-03"},
     "5c0d8710-98a4-4670-8f4e-008e63236f13": {"t":"Head of M&A","f":"2026-11-26"},
     "5d09daeb-2d7e-42de-9151-81a1341195c4": {"t":"Cloud Platform Engineer","f":"2026-10-24"},
@@ -62,7 +62,7 @@
     "13478d3f-0093-458f-9f84-af71e66db03f": {"t":"GRC Analyst","f":"2026-10-24","g":"2026-12-08"},
     "59083a14-b2b6-4dd8-8037-739aa1ad1e22": {"t":"Senior Data Analyst - Marketing","f":"2026-10-24","g":"2026-11-11"},
     "142135ae-a15f-4ec7-90bb-cb4e7968bc09": {"t":"Support Engineer (APAC)","f":"2026-10-24"},
-    "161645ae-4043-4af1-92c5-2bd0183dd4d6": {"t":"Legal Operations Specialist","f":"2026-12-04"},
+    "161645ae-4043-4af1-92c5-2bd0183dd4d6": {"t":"Legal Operations Specialist","f":"2026-12-04","g":"2026-12-23"},
     "344787f2-d115-4056-87ca-7668fc14be3d": {"t":"AWS Gaming GTM Segment Lead","f":"2026-10-24","g":"2026-11-13"},
     "621516b5-4d8f-4ee9-8287-2da12e63d023": {"t":"OrioleDB Developer","f":"2026-10-24"},
     "3889002e-536e-4046-a330-70e942b0cc96": {"t":"Database Support Engineer (EMEA)","f":"2026-10-24"},
@@ -81,7 +81,7 @@
     "b4a2f5e5-5c51-4c1a-abde-a89de27451c7": {"t":"Engineering Manager, Billing","f":"2026-10-24","g":"2026-11-11"},
     "b6a9e6ac-ec33-4cc6-9942-14626b80e0a2": {"t":"Detection & Response Lead","f":"2026-12-04"},
     "b75ba81e-54cc-4393-a575-bc41776b0113": {"t":"Software Engineer - Spark (APAC)","f":"2026-10-24"},
-    "b566fbf8-2894-4314-9533-8fa920e80c19": {"t":"Executive Assistant to the CEO","f":"2026-10-24"},
+    "b566fbf8-2894-4314-9533-8fa920e80c19": {"t":"Executive Assistant to the CEO","f":"2026-10-24","g":"2026-12-23"},
     "b65287c7-2071-4bc6-8717-58c090e2a372": {"t":"SDK Engineer - Python","f":"2026-10-24","g":"2026-12-16"},
     "bd5ce178-84c9-469e-89f4-493c21b50622": {"t":"Product Manager - Realtime","f":"2026-10-24","g":"2026-12-16"},
     "c01f7436-1fdd-4a3e-8b96-8cadc33b006e": {"t":"Support Engineer (EMEA)","f":"2026-10-24"},
@@ -110,6 +110,6 @@
     "f52fd120-5fbe-4e0d-949d-01e217ec77d6": {"t":"Technical Account Management (TAM) Leader","f":"2026-10-24","g":"2026-11-12"},
     "f6035bf8-4f44-4425-9944-d5509a3c8652": {"t":"Release Engineer","f":"2026-10-24","g":"2026-12-03"},
     "fab1525f-3d89-4d1c-9094-84d21647415e": {"t":"FinOps Engineer","f":"2026-10-24"},
-    "fb0b563a-e541-43fd-8555-9eb6473aaa11": {"t":"Software Engineer - AI Tooling Infrastructure","f":"2026-10-31"}
+    "fb0b563a-e541-43fd-8555-9eb6473aaa11": {"t":"Software Engineer - AI Tooling Infrastructure","f":"2026-10-31","g":"2026-12-23"}
   }
 }
