@@ -418,7 +418,7 @@
     "5398227008": {"t":"Staff+ Software Engineer, Auth & Identity","f":"2026-10-24"},
     "5398280008": {"t":"Data Center Operations Lead - Partner Site Operations","f":"2026-10-24","g":"2026-10-30"},
     "5398328008": {"t":"Commercialization Program Manager","f":"2026-10-24"},
-    "5398360008": {"t":"IP Counsel, Trademarks & Domains","f":"2026-10-24"},
+    "5398360008": {"t":"IP Counsel, Trademarks & Domains","f":"2026-10-24","g":"2026-12-24"},
     "5398438008": {"t":"Customer Success Manager, Beneficial Deployments","f":"2026-10-24"},
     "5398827008": {"t":"Transaction Manager","f":"2026-10-24"},
     "5398829008": {"t":"Transaction Principal, EU","f":"2026-10-24","g":"2026-12-17"},
@@ -762,7 +762,7 @@
     "5462557008": {"t":"Communications Manager, Claude Developer Platform","f":"2026-10-24","g":"2026-12-04"},
     "5462661008": {"t":"Learning & Education Specialist","f":"2026-11-07"},
     "5462718008": {"t":"Data Center Facility Operations Lead - Commissioning & Delivery","f":"2026-10-24","g":"2026-10-30"},
-    "5462761008": {"t":"Product Counsel","f":"2026-10-24"},
+    "5462761008": {"t":"Product Counsel","f":"2026-10-24","g":"2026-12-24"},
     "5462881008": {"t":"Incident Manager, Safeguards","f":"2026-10-24","g":"2026-12-02"},
     "5462893008": {"t":"Technical Safeguards Enforcement Analyst, Agentic Alignment","f":"2026-10-25"},
     "5462966008": {"t":"Security Data Engineer","f":"2026-10-27"},
@@ -921,7 +921,7 @@
     "5491501008": {"t":"Area Lead, Data Center Security Operations (NORAM - North East)","f":"2026-11-26"},
     "5491573008": {"t":"Program Manager, Cloud Partners","f":"2026-11-23"},
     "5491575008": {"t":"Campaign Manager","f":"2026-11-23"},
-    "5491578008": {"t":"Head of Campaign Operations","f":"2026-11-23"},
+    "5491578008": {"t":"Head of Campaign Operations","f":"2026-11-23","g":"2026-12-24"},
     "5491596008": {"t":"Incentive Operations Manager","f":"2026-12-18"},
     "5492007008": {"t":"Manager, Account Executive - Strategic  AI Native Businesses","f":"2026-12-05"},
     "5492812008": {"t":"Engineering Manager, Engineering Trust","f":"2026-12-02"},
@@ -1159,6 +1159,8 @@
     "5518016008": {"t":"Safeguards Enforcement Analyst, Health","f":"2026-12-23"},
     "5518018008": {"t":"Safeguards Enforcement Analyst, Child Safety","f":"2026-12-23"},
     "5518026008": {"t":"Safeguards Enforcement Analyst, Account Abuse","f":"2026-12-23"},
-    "5518785008": {"t":"Head of Strategy & Operations, Hiring Programs","f":"2026-12-23"}
+    "5518785008": {"t":"Head of Strategy & Operations, Hiring Programs","f":"2026-12-23"},
+    "5519123008": {"t":"Procurement Operations Business Partner, Life Sciences","f":"2026-12-24"},
+    "5519125008": {"t":"Procurement Operations Business Partner, R&D Hardware","f":"2026-12-24"}
   }
 }
