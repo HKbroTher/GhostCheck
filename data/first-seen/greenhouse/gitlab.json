@@ -168,7 +168,7 @@
     "8857335002": {"t":"Professional Services Technical Architect - West","f":"2026-10-24","g":"2026-12-19"},
     "8857611002": {"t":"Associate Renewals Manager, India","f":"2026-10-24","g":"2026-10-29"},
     "8858174002": {"t":"Regional Sales Director, National Security Group","f":"2026-10-24"},
-    "8858197002": {"t":"Strategic Account Executive, Northeast","f":"2026-10-24"},
+    "8858197002": {"t":"Strategic Account Executive, Northeast","f":"2026-10-24","g":"2026-12-25"},
     "8859063002": {"t":"Support Engineer, U.S. Government Support (SHIFT)","f":"2026-10-24","g":"2026-12-11"},
     "8859224002": {"t":"Principal Product Marketing Manager, Competitive","f":"2026-10-24"},
     "8859657002": {"t":"Senior Professional Services Engineer, Japan","f":"2026-10-24"},
@@ -507,10 +507,14 @@
     "8995010002": {"t":"Senior Regional Marketing Manager","f":"2026-12-24"},
     "8995056002": {"t":"Strategic Pursuits  Account Executive, UKI","f":"2026-12-22"},
     "8995165002": {"t":"Regional Sales Director, Federal Civilian","f":"2026-12-23"},
+    "8995480002": {"t":"Solutions Architect - Financial Services","f":"2026-12-25"},
     "8995507002": {"t":"Staff Product Designer, AI Models","f":"2026-12-23"},
     "8995512002": {"t":"Staff Product Designer, AI Automations and Events","f":"2026-12-23"},
     "8995871002": {"t":"Manager, Support Engineering (EMEA)","f":"2026-12-24"},
+    "8997893002": {"t":"Senior Solutions Architect (West)","f":"2026-12-25"},
+    "8997945002": {"t":"Solutions Architect (SMB)","f":"2026-12-25"},
     "8998729002": {"t":"New Business Account Executive - DACH","f":"2026-12-24"},
-    "8998998002": {"t":"Engineering & Product Enablement Partner","f":"2026-12-24"}
+    "8998998002": {"t":"Engineering & Product Enablement Partner","f":"2026-12-24"},
+    "8999384002": {"t":"Senior Revenue Analytics Analyst","f":"2026-12-25"}
   }
 }

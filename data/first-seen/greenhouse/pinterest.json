@@ -203,7 +203,7 @@
     "8268344": {"t":"Lead Copywriter","f":"2026-10-24","g":"2026-12-21"},
     "8268346": {"t":"Sr. Integrated Marketing Lead","f":"2026-10-24","g":"2026-11-05"},
     "8268348": {"t":"Integrated Marketing Lead, Global Programming & Industry","f":"2026-10-24","g":"2026-11-14"},
-    "8268923": {"t":"Staff Machine Learning Engineer, Content Understanding","f":"2026-12-16"},
+    "8268923": {"t":"Staff Machine Learning Engineer, Content Understanding","f":"2026-12-16","g":"2026-12-25"},
     "8269069": {"t":"Engineering Manager II, Database and Indexer Platform","f":"2026-11-24"},
     "8273738": {"t":"Lead Client Partner, Travel","f":"2026-10-24","g":"2026-12-02"},
     "8274384": {"t":"Director, Product Management - Personalization & Marketplace","f":"2026-11-19","g":"2026-12-08"},
@@ -308,9 +308,17 @@
     "8499452": {"t":"Sr. Staff Technical Program Manager, Monetization","f":"2026-12-23"},
     "8505947": {"t":"Sr. Client Account Manager (12 Months Fixed Term)","f":"2026-12-23"},
     "8510403": {"t":"Sr. Client Partner, Mid-Market","f":"2026-12-24"},
+    "8510405": {"t":"Sr. Client Account Manager, Mid-Market, Germany","f":"2026-12-25"},
+    "8510407": {"t":"Sr. Client Partner, Mid-Market, Germany","f":"2026-12-25"},
     "8510409": {"t":"Client Partner II, Mid-Market","f":"2026-12-24"},
+    "8510413": {"t":"Sr. Client Account Manager, Mid-Market","f":"2026-12-25"},
     "8510415": {"t":"Client Partner II","f":"2026-12-24"},
+    "8510417": {"t":"Client Partner, Mid-Market France","f":"2026-12-25"},
     "8510427": {"t":"Industry Manager II, Mid-Market","f":"2026-12-24"},
-    "8510429": {"t":"Client Account Manager II","f":"2026-12-24"}
+    "8510429": {"t":"Client Account Manager II","f":"2026-12-24"},
+    "8510433": {"t":"Industry Manager, Mid-Market, Germany (Leadership)","f":"2026-12-25"},
+    "8510435": {"t":"Client Partner, Mid-Market Germany","f":"2026-12-25"},
+    "8510439": {"t":"Client Account Manager, Mid-Market France","f":"2026-12-25"},
+    "8510441": {"t":"Client Account Manager, Mid-Market, Germany","f":"2026-12-25"}
   }
 }
