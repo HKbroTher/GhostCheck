@@ -105,7 +105,7 @@
     "8797376002": {"t":"Data Engineer Intern (Summer 2027)","f":"2026-10-24","g":"2026-12-15"},
     "8797819002": {"t":"Software Engineer Intern, Frontend (Summer 2027)","f":"2026-10-24"},
     "8797859002": {"t":"Software Engineer Intern, Fullstack (Summer 2027 - Toronto)","f":"2026-10-24"},
-    "8802222002": {"t":"Business Systems Engineer Intern, Finance Technology (Summer 2027)","f":"2026-10-24"},
+    "8802222002": {"t":"Business Systems Engineer Intern, Finance Technology (Summer 2027)","f":"2026-10-24","g":"2026-12-28"},
     "8802332002": {"t":"Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)","f":"2026-10-24"},
     "8806552002": {"t":"Software Engineer, Identity","f":"2026-10-31","g":"2026-11-12"},
     "8806570002": {"t":"Backend Software Engineer, Airports","f":"2026-10-24","g":"2026-11-19"},
@@ -126,7 +126,7 @@
     "8838923002": {"t":"Sr. Manager, GTM Strategy & Sales Packaging","f":"2026-10-24","g":"2026-11-09"},
     "8839156002": {"t":"AV Program Manager","f":"2026-10-24","g":"2026-11-13"},
     "8840187002": {"t":"Repair Operations Lead","f":"2026-10-24","g":"2026-12-11"},
-    "8843341002": {"t":"Applied Scientist Intern, PhD (Summer 2027)","f":"2026-10-24"},
+    "8843341002": {"t":"Applied Scientist Intern, PhD (Summer 2027)","f":"2026-10-24","g":"2026-12-28"},
     "8843527002": {"t":"Senior Account Executive","f":"2026-10-24","g":"2026-11-20"},
     "8852959002": {"t":"Salesforce Architect","f":"2026-10-24","g":"2026-12-24"},
     "8852982002": {"t":"Manager, Legislative Counsel","f":"2026-10-24","g":"2026-11-02"},
@@ -317,7 +317,7 @@
     "8993363002": {"t":"Senior Program Manager, TechOps (M&A)","f":"2026-12-22"},
     "8993375002": {"t":"Senior Director, Global Accounting Operations","f":"2026-12-19"},
     "8995065002": {"t":"Account Manager, Hospitality Sales","f":"2026-12-22"},
-    "8995092002": {"t":"(Senior) IT Support Specialist","f":"2026-12-22","g":"2026-12-23"},
+    "8995092002": {"t":"(Senior) IT Support Specialist","f":"2026-12-22"},
     "8995120002": {"t":"Senior Operations Manager","f":"2026-12-22","g":"2026-12-23"},
     "8995168002": {"t":"General Manager, Germany & Austria","f":"2026-12-22","g":"2026-12-23"},
     "8995187002": {"t":"Head of Operations - Ireland Maternity Cover","f":"2026-12-22"},
@@ -333,7 +333,7 @@
     "8996620002": {"t":"Senior Product Manager - Invoicing and Partner Payouts (m/f/d)","f":"2026-12-23"},
     "8996621002": {"t":"Senior Product Manager - Invoicing and Partner Payouts (m/f/d)","f":"2026-12-23"},
     "8996624002": {"t":"Recruiting Coordinator (m/f/d)","f":"2026-12-23"},
-    "8996924002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23"},
-    "8996937002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23"}
+    "8996924002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23","g":"2026-12-28"},
+    "8996937002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23","g":"2026-12-28"}
   }
 }

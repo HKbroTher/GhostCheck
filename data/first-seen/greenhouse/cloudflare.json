@@ -128,7 +128,7 @@
     "8046869": {"t":"Interconnection Manager, Network Strategy Americas","f":"2026-10-28","g":"2026-11-17"},
     "8049608": {"t":"Social Media Strategy Director","f":"2026-10-24","g":"2026-11-06"},
     "8049820": {"t":"Partner Solutions Architect- Service Providers  Location New York/ New Jersey, Dallas, Denver or Seattle.","f":"2026-10-24"},
-    "8050813": {"t":"Principal Systems Engineer, Data Intelligence & Analytics Team","f":"2026-10-24"},
+    "8050813": {"t":"Principal Systems Engineer, Data Intelligence & Analytics Team","f":"2026-10-24","g":"2026-12-28"},
     "8051547": {"t":"Director, Enterprise Sales (AI & Digital Natives)","f":"2026-10-24","g":"2026-10-30"},
     "8054669": {"t":"Principal Engineer - GTM Data Platform","f":"2026-10-24","g":"2026-11-30"},
     "8055118": {"t":"Data Engineer","f":"2026-10-24"},
@@ -166,7 +166,7 @@
     "8089141": {"t":"Senior Named Account Executive (AI & Digital Natives)","f":"2026-10-24"},
     "8097321": {"t":"AI Security Research & Red Team Engineer","f":"2026-10-24"},
     "8097852": {"t":"Senior Account Executive, Colombia","f":"2026-10-24"},
-    "8097869": {"t":"Senior Account Executive, Chile","f":"2026-10-24"},
+    "8097869": {"t":"Senior Account Executive, Chile","f":"2026-10-24","g":"2026-12-28"},
     "8097947": {"t":"Senior Customer Engineer, HK/Taiwan (Pre-sales)","f":"2026-10-24"},
     "8098311": {"t":"Senior Manager, Customer Engineering, Iberia & Italy","f":"2026-10-24","g":"2026-11-03"},
     "8098922": {"t":"Statutory Manager","f":"2026-10-24","g":"2026-11-09"},
@@ -290,7 +290,7 @@
     "8185558": {"t":"Senior Engineering Manager, Customer Observability","f":"2026-10-24"},
     "8185561": {"t":"Senior Software Engineer, Internal Fraud Platform","f":"2026-10-24","g":"2026-10-29"},
     "8185723": {"t":"Senior Engineering Manager — Network Connectivity","f":"2026-10-24"},
-    "8185854": {"t":"Partner Engineer, Spain","f":"2026-10-24"},
+    "8185854": {"t":"Partner Engineer, Spain","f":"2026-10-24","g":"2026-12-28"},
     "8186045": {"t":"Senior Solutions Engineer, Cloudflare One (SASE/SSE)","f":"2026-10-24","g":"2026-11-17"},
     "8186255": {"t":"Senior Lead Management Specialist","f":"2026-10-24"},
     "8187404": {"t":"Senior Systems Engineer, Network Protocols & Distributed Systems","f":"2026-10-24"},
@@ -419,7 +419,7 @@
     "8255561": {"t":"Senior Technical Program Manager","f":"2026-10-24","g":"2026-12-12"},
     "8256332": {"t":"Senior Forward Deployed Infrastructure Engineer","f":"2026-10-24"},
     "8256449": {"t":"Workplace Coordinator","f":"2026-10-24"},
-    "8256872": {"t":"Senior Digital Native Named Account Executive - Seattle","f":"2026-10-24"},
+    "8256872": {"t":"Senior Digital Native Named Account Executive - Seattle","f":"2026-10-24","g":"2026-12-28"},
     "8257140": {"t":"Systems Engineer - Data Security","f":"2026-10-24"},
     "8257165": {"t":"Mid-Market Account Manager. Mexico and Central America.","f":"2026-10-24"},
     "8257533": {"t":"Senior Principal, GTM Data Operations","f":"2026-10-24","g":"2026-12-02"},
@@ -571,7 +571,7 @@
     "8350481": {"t":"Principal, Customer Strategy & Storytelling","f":"2026-11-06","g":"2026-12-18"},
     "8350645": {"t":"Enterprise Account Executive Mexico","f":"2026-11-07"},
     "8350836": {"t":"Customer Engineer AI/ Start Up's","f":"2026-11-07"},
-    "8352969": {"t":"Technical Support Engineer, Zero Trust","f":"2026-11-11"},
+    "8352969": {"t":"Technical Support Engineer, Zero Trust","f":"2026-11-11","g":"2026-12-28"},
     "8354632": {"t":"Principal - APJC Benefits and Program Manager","f":"2026-11-06","g":"2026-12-17"},
     "8354678": {"t":"HR Operations Specialist, Japanese Speaker (12-months contract)","f":"2026-11-05"},
     "8354680": {"t":"People Operations Specialist, Japanese Speaker (12-months contract)","f":"2026-11-05"},
@@ -857,6 +857,7 @@
     "8510090": {"t":"Senior Customer Engineer, Named - Northeast","f":"2026-12-23"},
     "8510106": {"t":"Public Relations Director, Cybersecurity & Threat Intel","f":"2026-12-23"},
     "8510561": {"t":"Senior Recruiting Coordinator","f":"2026-12-24"},
-    "8510984": {"t":"Senior Public Policy Manager, North Asia","f":"2026-12-24"}
+    "8510984": {"t":"Senior Public Policy Manager, North Asia","f":"2026-12-24"},
+    "8511152": {"t":"Senior People Team Business Partner","f":"2026-12-28"}
   }
 }
