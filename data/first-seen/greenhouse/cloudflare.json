@@ -351,7 +351,7 @@
     "8222091": {"t":"Senior Systems Engineer - Application Security","f":"2026-10-24","g":"2026-11-14"},
     "8222299": {"t":"Senior Account Executive, Strategic Pursuits - FSI, SAARC (Based in Bangalore)","f":"2026-10-24"},
     "8222614": {"t":"Sales Enablement Specialist - EMEA","f":"2026-10-24","g":"2026-11-19"},
-    "8222732": {"t":"Response Engineer - Cloudflare Managed Defense Center (CMDC)","f":"2026-10-24"},
+    "8222732": {"t":"Response Engineer - Cloudflare Managed Defense Center (CMDC)","f":"2026-10-24","g":"2026-12-29"},
     "8223319": {"t":"Principal Customer Engineer - Toronto Canada","f":"2026-10-24"},
     "8223359": {"t":"Senior Customer Engineer - Toronto Canada","f":"2026-10-24"},
     "8223480": {"t":"Hardware Systems Engineer","f":"2026-10-24"},
@@ -365,7 +365,7 @@
     "8226556": {"t":"Senior Customer Engineer - Toronto, Canada","f":"2026-10-24"},
     "8227167": {"t":"Senior Named Account Executive, Toronto","f":"2026-10-24"},
     "8227192": {"t":"Principal Campaign Manager","f":"2026-10-24","g":"2026-12-19"},
-    "8227832": {"t":"Data Center Design Engineer","f":"2026-11-03"},
+    "8227832": {"t":"Data Center Design Engineer","f":"2026-11-03","g":"2026-12-29"},
     "8229993": {"t":"Technical Support Engineer, Application Services","f":"2026-10-24"},
     "8229998": {"t":"Technical Support Engineer, Zero Trust","f":"2026-10-24"},
     "8230670": {"t":"Global Commercial Attorney (Public Sector)","f":"2026-10-24","g":"2026-11-20"},
@@ -513,7 +513,7 @@
     "8319231": {"t":"Model Operations Lead, AI Gateway","f":"2026-10-27"},
     "8319377": {"t":"Enterprise Architect - Toronto, Canada","f":"2026-10-27","g":"2026-12-02"},
     "8323824": {"t":"Senior Territory Account Executive, Korea","f":"2026-11-25"},
-    "8323918": {"t":"Senior Territory Account Executive - Shanghai","f":"2026-10-29"},
+    "8323918": {"t":"Senior Territory Account Executive - Shanghai","f":"2026-10-29","g":"2026-12-29"},
     "8324315": {"t":"Commercial Sales Director, West","f":"2026-10-29","g":"2026-12-16"},
     "8324908": {"t":"Systems Reliability Engineer - Core","f":"2026-10-29"},
     "8324952": {"t":"Federal Account Executive, Treasury","f":"2026-10-27","g":"2026-12-04"},
@@ -673,7 +673,7 @@
     "8402416": {"t":"Events Manager, Developer Platform","f":"2026-12-02"},
     "8402703": {"t":"Senior Majors Account Executive - Nashville","f":"2026-11-24"},
     "8402761": {"t":"Senior Majors Account Executive - Atlanta","f":"2026-11-21"},
-    "8402822": {"t":"Senior Strategic Account Executive, Financials - New York","f":"2026-11-21"},
+    "8402822": {"t":"Senior Strategic Account Executive, Financials - New York","f":"2026-11-21","g":"2026-12-29"},
     "8402860": {"t":"Senior Strategic Account Executive, Financials - North Carolina","f":"2026-11-21"},
     "8403410": {"t":"Oracle EPM Specialist","f":"2026-11-24"},
     "8403466": {"t":"Senior Commercial Account Executive (Salt Lake City, Denver or Phoenix)","f":"2026-11-20","g":"2026-11-30"},
@@ -858,6 +858,7 @@
     "8510106": {"t":"Public Relations Director, Cybersecurity & Threat Intel","f":"2026-12-23"},
     "8510561": {"t":"Senior Recruiting Coordinator","f":"2026-12-24"},
     "8510984": {"t":"Senior Public Policy Manager, North Asia","f":"2026-12-24"},
-    "8511152": {"t":"Senior People Team Business Partner","f":"2026-12-28"}
+    "8511152": {"t":"Senior People Team Business Partner","f":"2026-12-28"},
+    "8518255": {"t":"Principal Data Center Design Engineer","f":"2026-12-29"}
   }
 }

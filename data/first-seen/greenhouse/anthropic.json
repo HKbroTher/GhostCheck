@@ -546,7 +546,7 @@
     "5430939008": {"t":"Treasury, Liquidity & Capital Planning","f":"2026-10-24","g":"2026-10-28"},
     "5431285008": {"t":"Program Manager, Safeguards Workforce Operations","f":"2026-10-24","g":"2026-11-16"},
     "5431583008": {"t":"Podcast Buying & Partnerships Manager","f":"2026-10-24"},
-    "5432000008": {"t":"Commercial Legal Specialist, Technical AI Implementation","f":"2026-10-24"},
+    "5432000008": {"t":"Commercial Legal Specialist, Technical AI Implementation","f":"2026-10-24","g":"2026-12-29"},
     "5432020008": {"t":"Capacity Deployment Lead - Data Center Operations","f":"2026-10-24"},
     "5432425008": {"t":"Risk & Insurance Specialist","f":"2026-10-24","g":"2026-12-23"},
     "5432528008": {"t":"Incident Response Manager - Privacy","f":"2026-10-24","g":"2026-11-09"},
@@ -1165,6 +1165,7 @@
     "5519125008": {"t":"Procurement Operations Business Partner, R&D Hardware","f":"2026-12-24"},
     "5519901008": {"t":"Compute & Infrastructure Counsel, Hardware","f":"2026-12-27"},
     "5519906008": {"t":"Commercial Counsel, Japan","f":"2026-12-27"},
-    "5519911008": {"t":"Commercial Counsel, EMEA","f":"2026-12-27"}
+    "5519911008": {"t":"Commercial Counsel, EMEA","f":"2026-12-27"},
+    "5520359008": {"t":"Strategic Sourcing Business Partner, Life Sciences","f":"2026-12-29"}
   }
 }
