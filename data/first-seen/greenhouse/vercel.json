@@ -117,7 +117,7 @@
     "6248594004": {"t":"Manager, Startup Sales - Greenfield","f":"2026-11-05"},
     "6248603004": {"t":"Manager, Startup Sales - Install Base","f":"2026-11-05"},
     "6262094004": {"t":"Field Marketing Manager, Enterprise","f":"2026-11-18"},
-    "6262657004": {"t":"Senior Strategic Sourcing Manager - Engineering","f":"2026-11-17"},
+    "6262657004": {"t":"Senior Strategic Sourcing Manager - Engineering","f":"2026-11-17","g":"2026-12-30"},
     "6264524004": {"t":"Software Engineer, Vercel Agent","f":"2026-11-19"},
     "6268187004": {"t":"Director, Partner Marketing","f":"2026-11-21"},
     "6269284004": {"t":"Manager, Technical Account Management","f":"2026-11-24"},
@@ -129,6 +129,7 @@
     "6288853004": {"t":"Software Engineer, Full-Stack","f":"2026-12-16"},
     "6293501004": {"t":"Solutions Architect Lead, Japan","f":"2026-12-16"},
     "6297106004": {"t":"Senior Partner Manager","f":"2026-12-18"},
-    "6298893004": {"t":"Account Executive, Startups, Activations","f":"2026-12-18"}
+    "6298893004": {"t":"Account Executive, Startups, Activations","f":"2026-12-18"},
+    "6308512004": {"t":"Anti-Abuse Automation Engineer, Trust & Safety","f":"2026-12-30"}
   }
 }
