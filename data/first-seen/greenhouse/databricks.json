@@ -361,14 +361,14 @@
     "8501026002": {"t":"Head of EMEA Financial Services GTM","f":"2026-10-24","g":"2026-11-23"},
     "8501186002": {"t":"Engagement Manager","f":"2026-10-24"},
     "8502991002": {"t":"Solutions Architect - Games","f":"2026-10-24"},
-    "8503068002": {"t":"Manager - FDE (Forward Deployed Engineering)","f":"2026-10-24"},
+    "8503068002": {"t":"Manager - FDE (Forward Deployed Engineering)","f":"2026-10-24","g":"2026-12-31"},
     "8506402002": {"t":"Sales Leader, VC-Backed Startups","f":"2026-11-17","g":"2026-12-04"},
     "8508943002": {"t":"Staff Partner Engineer, Azure","f":"2026-10-24"},
     "8509534002": {"t":"Staff Software Engineer, Fullstack - AI Product (NYC)","f":"2026-10-24"},
     "8510921002": {"t":"Sr. Engineering Manager - Agentic Service Platform","f":"2026-10-24"},
     "8512856002": {"t":"Sr Software Engineer -Public Sector","f":"2026-10-24"},
     "8514430002": {"t":"Sr. Forward Deployed Engineer","f":"2026-10-24"},
-    "8517065002": {"t":"Manager, Field Engineering France  - Specialist Solutions Architects","f":"2026-10-24"},
+    "8517065002": {"t":"Manager, Field Engineering France  - Specialist Solutions Architects","f":"2026-10-24","g":"2026-12-31"},
     "8517555002": {"t":"Staff Software Engineer- Public Sector","f":"2026-10-24"},
     "8517577002": {"t":"Sr Production Engineer- Public Sector","f":"2026-10-24"},
     "8519350002": {"t":"Staff Production Engineer- Public Sector","f":"2026-10-24"},
@@ -976,7 +976,7 @@
     "8885039002": {"t":"Solutions Architect - Banking and Capital Markets (FINS)","f":"2026-11-11"},
     "8885041002": {"t":"Sr. Solutions Architect France","f":"2026-10-24"},
     "8885043002": {"t":"Lead Solutions Architect – MedTech (Strategic Account)","f":"2026-10-24"},
-    "8885045002": {"t":"Sr. Engagement Manager, FDE","f":"2026-10-24"},
+    "8885045002": {"t":"Sr. Engagement Manager, FDE","f":"2026-10-24","g":"2026-12-31"},
     "8885047002": {"t":"Solutions Architect Greenfield Enterprise France","f":"2026-10-24","g":"2026-12-24"},
     "8885049002": {"t":"Senior Solutions Architect - Digital Natives","f":"2026-10-24"},
     "8885067002": {"t":"Sr. Solutions Engineer","f":"2026-12-02","g":"2026-12-03"},
@@ -1253,7 +1253,7 @@
     "8974807002": {"t":"Business Development Representative (Hebrew-speaking)","f":"2026-12-09"},
     "8974809002": {"t":"Business Development Representative (Italian-speaking)","f":"2026-12-09"},
     "8974811002": {"t":"Business Development Representative (Spanish-speaking)","f":"2026-12-09","g":"2026-12-18"},
-    "8975456002": {"t":"AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)","f":"2026-12-24"},
+    "8975456002": {"t":"AI FDE (Forward Deployed Engineer) - New Grad (2027)","f":"2026-12-24"},
     "8975994002": {"t":"Strategic Account Executive, Financial Services","f":"2026-12-08"},
     "8976028002": {"t":"Solutions Architect UAE","f":"2026-12-15","g":"2026-12-23"},
     "8976821002": {"t":"Manager, Field Engineering - Retail","f":"2026-12-15"},
@@ -1304,6 +1304,7 @@
     "8998188002": {"t":"Solutions Architect (Pre-sales) - Utilities/ Energy","f":"2026-12-23"},
     "8998190002": {"t":"Solutions Architect (Pre-sales) – Manufacturing & Automotive","f":"2026-12-23"},
     "8998855002": {"t":"Workday Integration Developer","f":"2026-12-24"},
-    "8999628002": {"t":"Specialist Solutions Architect (Data Warehousing)","f":"2026-12-24"}
+    "8999628002": {"t":"Specialist Solutions Architect (Data Warehousing)","f":"2026-12-24"},
+    "9004186002": {"t":"Manager - FDE (Forward Deployed Engineering)","f":"2026-12-31"}
   }
 }

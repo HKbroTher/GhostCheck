@@ -38,7 +38,7 @@
     "8662205002": {"t":"Data Engineer","f":"2026-10-24"},
     "8662388002": {"t":"Senior Security Assurance Analyst","f":"2026-10-24","g":"2026-12-07"},
     "8675426002": {"t":"Investigator, Global Security","f":"2026-10-24","g":"2026-12-02"},
-    "8684440002": {"t":"Machine Learning Engineer, Safety and Customer Care AI","f":"2026-10-24"},
+    "8684440002": {"t":"Machine Learning Engineer, Safety and Customer Care AI","f":"2026-10-24","g":"2026-12-31"},
     "8688631002": {"t":"Staff Software Engineer, Lyft Business","f":"2026-10-24","g":"2026-12-19"},
     "8688633002": {"t":"Machine Learning Engineer, Fulfillment","f":"2026-10-24","g":"2026-11-14"},
     "8689127002": {"t":"Machine Learning Engineer","f":"2026-10-24","g":"2026-11-14"},
@@ -245,7 +245,7 @@
     "8943182002": {"t":"Counsel, Patents & IP","f":"2026-11-14"},
     "8944658002": {"t":"Engineering Manager, Ad Infra (Lyft Ads)","f":"2026-11-18"},
     "8944659002": {"t":"ML Engineer, Marketplace","f":"2026-11-18","g":"2026-12-07"},
-    "8948514002": {"t":"Training Lead, Autonomous Vehicle Technician Operations","f":"2026-11-18"},
+    "8948514002": {"t":"Training Lead, Autonomous Vehicle Technician Operations","f":"2026-11-18","g":"2026-12-31"},
     "8948517002": {"t":"Senior People Project Manager","f":"2026-11-18"},
     "8948519002": {"t":"People Project Manager","f":"2026-11-18","g":"2026-12-03"},
     "8948757002": {"t":"Analytics Lead, Growth Strategy & Analytics","f":"2026-11-18"},
@@ -336,11 +336,13 @@
     "8996924002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23","g":"2026-12-28"},
     "8996937002": {"t":"Backend Engineer (m/f/d)","f":"2026-12-23","g":"2026-12-28"},
     "9001162002": {"t":"Director, Chief of Staff, Chief People Officer","f":"2026-12-29"},
+    "9001805002": {"t":"Healthcare & Business Support Associate, Support Operations","f":"2026-12-31"},
     "9003091002": {"t":"Software Engineer","f":"2026-12-30"},
     "9003096002": {"t":"Data Scientist","f":"2026-12-30"},
     "9003102002": {"t":"Analytics Lead","f":"2026-12-30"},
     "9003104002": {"t":"Software Engineer","f":"2026-12-30"},
     "9003107002": {"t":"Analytics Manager","f":"2026-12-30"},
-    "9003112002": {"t":"Software Engineer","f":"2026-12-30"}
+    "9003112002": {"t":"Software Engineer","f":"2026-12-30"},
+    "9003729002": {"t":"Senior Backend Engineer, Road Safety & Telematics","f":"2026-12-31"}
   }
 }

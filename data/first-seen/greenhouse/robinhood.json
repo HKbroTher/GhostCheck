@@ -39,7 +39,7 @@
     "7958750": {"t":"Customer Experience Representative, Brokerage Services","f":"2026-10-24"},
     "7979657": {"t":"Senior Underwriting Associate","f":"2026-10-24"},
     "7982640": {"t":"Senior Android Engineer, Government Products","f":"2026-10-30","g":"2026-12-15"},
-    "7982916": {"t":"Customer Experience Representative, Executive Office","f":"2026-10-24"},
+    "7982916": {"t":"Customer Experience Representative, Executive Office","f":"2026-10-24","g":"2026-12-31"},
     "7997218": {"t":"Staff Data Scientist,  ML (Credit Risk)","f":"2026-10-24","g":"2026-12-10"},
     "7997547": {"t":"Assistant General Counsel, Derivatives","f":"2026-11-13"},
     "8008723": {"t":"Full Stack Software Engineer, Credit Cards & Banking","f":"2026-10-24"},
@@ -206,7 +206,7 @@
     "8324648": {"t":"Senior Payroll Tax Specialist","f":"2026-10-30"},
     "8327450": {"t":"Customer Experience Associate, Money","f":"2026-10-28"},
     "8329091": {"t":"Software Engineer, Developer Infrastructure","f":"2026-12-02"},
-    "8329280": {"t":"Customer Experience Associate, Pathway","f":"2026-10-28"},
+    "8329280": {"t":"Customer Experience Associate, Pathway","f":"2026-10-28","g":"2026-12-31"},
     "8329677": {"t":"Senior Quality Engineer","f":"2026-10-28"},
     "8331310": {"t":"Product Manager, Regulatory","f":"2026-11-02"},
     "8331424": {"t":"Crypto Compliance Lead, DeFi","f":"2026-11-26"},
@@ -282,7 +282,7 @@
     "8417835": {"t":"Corporate Treasury Operations Intern (Summer 2027)","f":"2026-12-02"},
     "8417892": {"t":"Capital Markets Intern (Summer 2027)","f":"2026-12-02"},
     "8421058": {"t":"Crypto Compliance Intern (Summer 2027)","f":"2026-12-02"},
-    "8421830": {"t":"Finance and Strategy Intern (Summer 2027)","f":"2026-12-02"},
+    "8421830": {"t":"Finance and Strategy Intern (Summer 2027)","f":"2026-12-02","g":"2026-12-31"},
     "8421861": {"t":"Enterprise Risk Management Intern (Summer 2027)","f":"2026-12-02"},
     "8421891": {"t":"Investor Relations Intern (Summer 2027)","f":"2026-12-02"},
     "8422091": {"t":"Product Regulatory and Privacy Intern (Summer 2027)","f":"2026-12-02"},
@@ -377,6 +377,7 @@
     "8512420": {"t":"Markets & Risk Operations Specialist","f":"2026-12-24"},
     "8521254": {"t":"Support Engineer","f":"2026-12-30"},
     "8521259": {"t":"Insider Threat Investigator","f":"2026-12-30"},
-    "8521264": {"t":"Senior Security Engineer, Insider Trust","f":"2026-12-30"}
+    "8521264": {"t":"Senior Security Engineer, Insider Trust","f":"2026-12-30"},
+    "8522739": {"t":"Customer Experience Representative, Trump Accounts","f":"2026-12-31"}
   }
 }
